@@ -1,0 +1,551 @@
+{
+  "pagination": {
+    "has_next": true,
+    "next_page_token": "Y3Vyc29yOnYyOpK0MjAyNS0wNC0xNlQxOTowMzowN1rOIsoq4Q=="
+  },
+  "profile": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/170270?s=64&v=4",
+    "bio": "Full-Time Open-Sourcerer. Focused on Swift & JavaScript. Makes macOS apps, CLI tools, npm packages.",
+    "company": null,
+    "created_at": "2009-12-20T22:57:02Z",
+    "created_utc": 1261349822,
+    "email": null,
+    "followers": 86115,
+    "followers_display_count": 86100,
+    "following": 16,
+    "following_display_count": 16,
+    "hireable": null,
+    "id": 170270,
+    "is_organization": false,
+    "is_sponsorable": true,
+    "link": "https://github.com/sindresorhus",
+    "location": null,
+    "login": "sindresorhus",
+    "name": "Sindre Sorhus",
+    "node_id": "MDQ6VXNlcjE3MDI3MA==",
+    "packages_count": 0,
+    "projects_count": 0,
+    "public_gists": 99,
+    "public_repos": 1149,
+    "repos": 1149,
+    "repos_display_count": 1149,
+    "site_admin": false,
+    "social_accounts": [
+      {
+        "label": "@sindresorhus",
+        "link": "https://twitter.com/sindresorhus",
+        "provider": "X"
+      },
+      {
+        "label": "@sindresorhus@mastodon.social",
+        "link": "https://mastodon.social/@sindresorhus",
+        "provider": "Mastodon"
+      },
+      {
+        "label": "@sindresorhus.com",
+        "link": "https://bsky.app/profile/sindresorhus.com",
+        "provider": "Bluesky"
+      },
+      {
+        "label": "sindresorhus",
+        "link": "https://instagram.com/sindresorhus",
+        "provider": "Instagram"
+      }
+    ],
+    "sponsoring_count": 4,
+    "sponsors_link": "https://github.com/sponsors/sindresorhus",
+    "starred_count": 2980,
+    "twitter_username": "sindresorhus",
+    "type": "User",
+    "updated_at": "2026-11-26T22:24:17Z",
+    "updated_utc": 1795731857,
+    "user_view_type": "public",
+    "website": "https://sindresorhus.com/apps"
+  },
+  "star_lists": [
+    {
+      "link": "https://github.com/stars/sindresorhus/lists/my-open-source-apps",
+      "name": "My open-source apps 3 repositories"
+    }
+  ],
+  "starred_repositories": [
+    {
+      "description": "ESLint plugin focused on encouraging consistent usage of \"type-fest\" and \"ts-extras\"",
+      "forks": 3,
+      "full_name": "Nick2bad4u/eslint-plugin-typefest",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "link": "https://github.com/Nick2bad4u/eslint-plugin-typefest",
+      "name": "eslint-plugin-typefest",
+      "owner": {
+        "login": "Nick2bad4u"
+      },
+      "position": 1,
+      "stars": 17,
+      "updated_at": "2026-11-22T09:57:45Z",
+      "updated_utc": 1795341465
+    },
+    {
+      "description": "Rust port of the TypeScript 7 type checker",
+      "forks": 87,
+      "full_name": "oxc-project/tsrs",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "link": "https://github.com/oxc-project/tsrs",
+      "name": "tsrs",
+      "owner": {
+        "login": "oxc-project"
+      },
+      "position": 2,
+      "stars": 3510,
+      "updated_at": "2026-12-01T19:24:58Z",
+      "updated_utc": 1796153098
+    },
+    {
+      "description": "Encode, decode, and render GIF files",
+      "forks": 3,
+      "full_name": "sindresorhus/gifkit",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "link": "https://github.com/sindresorhus/gifkit",
+      "name": "gifkit",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 3,
+      "stars": 36,
+      "updated_at": "2026-10-15T18:27:08Z",
+      "updated_utc": 1792088828
+    },
+    {
+      "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
+      "forks": 645,
+      "full_name": "abue-ammar/tinycast",
+      "language": "Swift",
+      "language_color": "#F05138",
+      "link": "https://github.com/abue-ammar/tinycast",
+      "name": "tinycast",
+      "owner": {
+        "login": "abue-ammar"
+      },
+      "position": 4,
+      "stars": 10158,
+      "updated_at": "2026-12-01T19:26:53Z",
+      "updated_utc": 1796153213
+    },
+    {
+      "description": "Parse Server-Sent Events (SSE) from a Response",
+      "forks": 2,
+      "full_name": "sindresorhus/parse-sse",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "link": "https://github.com/sindresorhus/parse-sse",
+      "name": "parse-sse",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 5,
+      "stars": 93,
+      "updated_at": "2025-10-25T16:46:47Z",
+      "updated_utc": 1761410807
+    },
+    {
+      "description": "Count bytes passing through a stream",
+      "forks": 2,
+      "full_name": "sindresorhus/byte-counter",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "link": "https://github.com/sindresorhus/byte-counter",
+      "name": "byte-counter",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 6,
+      "stars": 36,
+      "updated_at": "2025-10-29T11:38:48Z",
+      "updated_utc": 1761737928
+    },
+    {
+      "description": "setTimeout and setInterval that work with delays longer than 24.8 days",
+      "forks": 4,
+      "full_name": "sindresorhus/unlimited-timeout",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "link": "https://github.com/sindresorhus/unlimited-timeout",
+      "name": "unlimited-timeout",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 7,
+      "stars": 48,
+      "updated_at": "2026-10-17T14:32:27Z",
+      "updated_utc": 1792247547
+    },
+    {
+      "description": "A Swift implementation of the Simple Color Palette format",
+      "forks": 0,
+      "full_name": "simple-color-palette/SimpleColorPaletteSwift",
+      "language": "Swift",
+      "language_color": "#F05138",
+      "link": "https://github.com/simple-color-palette/SimpleColorPaletteSwift",
+      "name": "SimpleColorPaletteSwift",
+      "owner": {
+        "login": "simple-color-palette"
+      },
+      "position": 8,
+      "stars": 12,
+      "updated_at": "2025-10-20T06:05:51Z",
+      "updated_utc": 1760940351
+    },
+    {
+      "description": "Detect whether the filesystem backing a path is case-sensitive",
+      "forks": 0,
+      "full_name": "sindresorhus/is-filesystem-case-sensitive",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "link": "https://github.com/sindresorhus/is-filesystem-case-sensitive",
+      "name": "is-filesystem-case-sensitive",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 9,
+      "stars": 35,
+      "updated_at": "2026-04-02T14:55:19Z",
+      "updated_utc": 1775141719
+    },
+    {
+      "description": "Useful utilities for working with Fetch",
+      "forks": 7,
+      "full_name": "sindresorhus/fetch-extras",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "link": "https://github.com/sindresorhus/fetch-extras",
+      "name": "fetch-extras",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 10,
+      "stars": 424,
+      "updated_at": "2026-06-29T14:15:04Z",
+      "updated_utc": 1782742504
+    },
+    {
+      "description": "Parse and write macOS .DS_Store files from Swift",
+      "forks": 2,
+      "full_name": "sindresorhus/DSStore",
+      "language": "Swift",
+      "language_color": "#F05138",
+      "link": "https://github.com/sindresorhus/DSStore",
+      "name": "DSStore",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 11,
+      "stars": 82,
+      "updated_at": "2026-11-06T20:53:25Z",
+      "updated_utc": 1793998405
+    },
+    {
+      "description": "A proposal for a new streams API",
+      "forks": 8,
+      "full_name": "WinterTC55/iter-streams",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "link": "https://github.com/WinterTC55/iter-streams",
+      "name": "iter-streams",
+      "owner": {
+        "login": "WinterTC55"
+      },
+      "position": 12,
+      "stars": 464,
+      "updated_at": "2026-11-29T23:08:29Z",
+      "updated_utc": 1795993709
+    },
+    {
+      "description": "Reveal a file in the system file manager (Finder, Explorer, etc.)",
+      "forks": 4,
+      "full_name": "sindresorhus/reveal-file",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "link": "https://github.com/sindresorhus/reveal-file",
+      "name": "reveal-file",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 13,
+      "stars": 69,
+      "updated_at": "2026-11-03T19:13:23Z",
+      "updated_utc": 1793733203
+    },
+    {
+      "description": "Browser-compatible implementations of some of Node.js' URL utilities",
+      "forks": 3,
+      "full_name": "sindresorhus/url-extras",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "link": "https://github.com/sindresorhus/url-extras",
+      "name": "url-extras",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 14,
+      "stars": 30,
+      "updated_at": "2025-11-03T20:22:09Z",
+      "updated_utc": 1762201329
+    },
+    {
+      "description": "Split buffers and streams into smaller chunks",
+      "forks": 1,
+      "full_name": "sindresorhus/chunk-data",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "link": "https://github.com/sindresorhus/chunk-data",
+      "name": "chunk-data",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 15,
+      "stars": 73,
+      "updated_at": "2025-10-20T14:07:31Z",
+      "updated_utc": 1760969251
+    },
+    {
+      "description": "Useful CSS custom functions using the new @​function rule",
+      "forks": 16,
+      "full_name": "sindresorhus/css-extras",
+      "language": "CSS",
+      "language_color": "#663399",
+      "link": "https://github.com/sindresorhus/css-extras",
+      "name": "css-extras",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 16,
+      "stars": 975,
+      "updated_at": "2026-01-24T13:00:04Z",
+      "updated_utc": 1769259604
+    },
+    {
+      "description": "A Rust implementation of the Simple Color Palette format — a minimal JSON-based file format for defining color palettes",
+      "forks": 3,
+      "full_name": "simple-color-palette/rust-package",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "link": "https://github.com/simple-color-palette/rust-package",
+      "name": "rust-package",
+      "owner": {
+        "login": "simple-color-palette"
+      },
+      "position": 17,
+      "stars": 45,
+      "updated_at": "2026-10-18T05:55:20Z",
+      "updated_utc": 1792302920
+    },
+    {
+      "description": "Type assertions aka less-broken `typeof`",
+      "forks": 20,
+      "full_name": "sindresorhus/component-type",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "link": "https://github.com/sindresorhus/component-type",
+      "name": "component-type",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 18,
+      "stars": 96,
+      "updated_at": "2026-09-18T19:03:50Z",
+      "updated_utc": 1789758230
+    },
+    {
+      "description": "Simple event emitter",
+      "forks": 117,
+      "full_name": "sindresorhus/component-emitter",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "link": "https://github.com/sindresorhus/component-emitter",
+      "name": "component-emitter",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 19,
+      "stars": 608,
+      "updated_at": "2026-09-18T19:03:48Z",
+      "updated_utc": 1789758228
+    },
+    {
+      "description": "An error subclass for wrapping non-error values",
+      "forks": 1,
+      "full_name": "sindresorhus/non-error",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "link": "https://github.com/sindresorhus/non-error",
+      "name": "non-error",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 20,
+      "stars": 43,
+      "updated_at": "2025-10-20T14:04:48Z",
+      "updated_utc": 1760969088
+    },
+    {
+      "description": "Some useful utilities I often need",
+      "forks": 10,
+      "full_name": "sindresorhus/unicorn-magic",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "link": "https://github.com/sindresorhus/unicorn-magic",
+      "name": "unicorn-magic",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 21,
+      "stars": 57,
+      "updated_at": "2026-09-24T02:54:43Z",
+      "updated_utc": 1790218483
+    },
+    {
+      "description": "Unique tag for use in the type-fest Tagged type",
+      "forks": 0,
+      "full_name": "sindresorhus/tagged-tag",
+      "link": "https://github.com/sindresorhus/tagged-tag",
+      "name": "tagged-tag",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 22,
+      "stars": 27,
+      "updated_at": "2026-09-18T19:16:28Z",
+      "updated_utc": 1789758988
+    },
+    {
+      "description": "Essential utilities for TypeScript projects",
+      "forks": 25,
+      "full_name": "sindresorhus/ts-extras",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "link": "https://github.com/sindresorhus/ts-extras",
+      "name": "ts-extras",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 23,
+      "stars": 823,
+      "updated_at": "2026-11-18T17:17:58Z",
+      "updated_utc": 1795022278
+    },
+    {
+      "description": "Adds copy functionality to browser picker apps",
+      "forks": 9,
+      "full_name": "sindresorhus/Copy-URL",
+      "language": "Swift",
+      "language_color": "#F05138",
+      "link": "https://github.com/sindresorhus/Copy-URL",
+      "name": "Copy-URL",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 24,
+      "stars": 145,
+      "updated_at": "2025-10-21T07:43:05Z",
+      "updated_utc": 1761032585
+    },
+    {
+      "description": "Get and set images on the macOS clipboard",
+      "forks": 2,
+      "full_name": "sindresorhus/clipboard-image",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "link": "https://github.com/sindresorhus/clipboard-image",
+      "name": "clipboard-image",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 25,
+      "stars": 50,
+      "updated_at": "2025-08-27T12:04:39Z",
+      "updated_utc": 1756296279
+    },
+    {
+      "description": "Check if the current Linux session is using Wayland",
+      "forks": 2,
+      "full_name": "sindresorhus/is-wayland",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "link": "https://github.com/sindresorhus/is-wayland",
+      "name": "is-wayland",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 26,
+      "stars": 20,
+      "updated_at": "2025-09-23T19:07:39Z",
+      "updated_utc": 1758654459
+    },
+    {
+      "description": "Utilities for working with Windows Subsystem for Linux (WSL)",
+      "forks": 1,
+      "full_name": "sindresorhus/wsl-utils",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "link": "https://github.com/sindresorhus/wsl-utils",
+      "name": "wsl-utils",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 27,
+      "stars": 76,
+      "updated_at": "2026-09-30T05:08:04Z",
+      "updated_utc": 1790744884
+    },
+    {
+      "description": "Create a multicast stream that lets multiple consumers independently read the same data",
+      "forks": 5,
+      "full_name": "sindresorhus/multicast-stream",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "link": "https://github.com/sindresorhus/multicast-stream",
+      "name": "multicast-stream",
+      "owner": {
+        "login": "sindresorhus"
+      },
+      "position": 28,
+      "stars": 189,
+      "updated_at": "2025-07-06T22:50:06Z",
+      "updated_utc": 1751842206
+    },
+    {
+      "description": "gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI",
+      "forks": 2206,
+      "full_name": "openai/gpt-oss",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "link": "https://github.com/openai/gpt-oss",
+      "name": "gpt-oss",
+      "owner": {
+        "login": "openai"
+      },
+      "position": 29,
+      "stars": 20580,
+      "updated_at": "2026-10-29T16:42:13Z",
+      "updated_utc": 1793292133
+    },
+    {
+      "description": "Lightweight coding agent that runs in your terminal",
+      "forks": 21704,
+      "full_name": "openai/codex",
+      "language": "Rust",
+      "language_color": "#dea584",
+      "link": "https://github.com/openai/codex",
+      "name": "codex",
+      "owner": {
+        "login": "openai"
+      },
+      "position": 30,
+      "stars": 137001,
+      "updated_at": "2026-12-01T20:48:37Z",
+      "updated_utc": 1796158117
+    }
+  ]
+}

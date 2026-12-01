@@ -1,0 +1,489 @@
+{
+  "people": [
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/1209?s=70&v=4",
+      "id": 1209,
+      "link": "https://github.com/sverrejoh",
+      "login": "sverrejoh"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/1472?s=70&v=4",
+      "id": 1472,
+      "link": "https://github.com/radical",
+      "login": "radical"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/2320?s=70&v=4",
+      "id": 2320,
+      "link": "https://github.com/alloy",
+      "login": "alloy"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/2892?s=70&v=4",
+      "id": 2892,
+      "link": "https://github.com/shanselman",
+      "login": "shanselman"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/3548?s=70&v=4",
+      "id": 3548,
+      "link": "https://github.com/AArnott",
+      "login": "AArnott"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/3635?s=70&v=4",
+      "id": 3635,
+      "link": "https://github.com/krukow",
+      "login": "krukow"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/4516?s=70&v=4",
+      "id": 4516,
+      "link": "https://github.com/archerzz",
+      "login": "archerzz"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/5578?s=70&v=4",
+      "id": 5578,
+      "link": "https://github.com/peterwald",
+      "login": "peterwald"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/6001?s=70&v=4",
+      "id": 6001,
+      "link": "https://github.com/pirelenito",
+      "login": "pirelenito"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/7073?s=70&v=4",
+      "id": 7073,
+      "link": "https://github.com/master",
+      "login": "master"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/7574?s=70&v=4",
+      "id": 7574,
+      "link": "https://github.com/analogrelay",
+      "login": "analogrelay"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/11236?s=70&v=4",
+      "id": 11236,
+      "link": "https://github.com/bterlson",
+      "login": "bterlson"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/11922?s=70&v=4",
+      "id": 11922,
+      "link": "https://github.com/hilli",
+      "login": "hilli"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/12575?s=70&v=4",
+      "id": 12575,
+      "link": "https://github.com/Porges",
+      "login": "Porges"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/12909?s=70&v=4",
+      "id": 12909,
+      "link": "https://github.com/jmbr",
+      "login": "jmbr"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/19589?s=70&v=4",
+      "id": 19589,
+      "link": "https://github.com/tylerbutler",
+      "login": "tylerbutler"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/22016?s=70&v=4",
+      "id": 22016,
+      "link": "https://github.com/weltling",
+      "login": "weltling"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/23485?s=70&v=4",
+      "id": 23485,
+      "link": "https://github.com/Blackhex",
+      "login": "Blackhex"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/23497?s=70&v=4",
+      "id": 23497,
+      "link": "https://github.com/mahata",
+      "login": "mahata"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/24063?s=70&v=4",
+      "id": 24063,
+      "link": "https://github.com/lewing",
+      "login": "lewing"
+    }
+  ],
+  "pinned_repositories": [
+    {
+      "description": "Visual Studio Code",
+      "forks": 44700,
+      "forks_approximate": true,
+      "full_name": "microsoft/vscode",
+      "id": 41881900,
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "link": "https://github.com/microsoft/vscode",
+      "name": "vscode",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 1,
+      "stars": 196000,
+      "stars_approximate": true,
+      "visibility": "Public"
+    },
+    {
+      "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
+      "forks": 14500,
+      "forks_approximate": true,
+      "full_name": "microsoft/TypeScript",
+      "id": 20929025,
+      "language": "Go",
+      "language_color": "#00ADD8",
+      "link": "https://github.com/microsoft/TypeScript",
+      "name": "TypeScript",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 2,
+      "stars": 112000,
+      "stars_approximate": true,
+      "visibility": "Public"
+    },
+    {
+      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+      "forks": 8700,
+      "forks_approximate": true,
+      "full_name": "microsoft/PowerToys",
+      "id": 184456251,
+      "language": "C",
+      "language_color": "#555555",
+      "link": "https://github.com/microsoft/PowerToys",
+      "name": "PowerToys",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 3,
+      "stars": 142000,
+      "stars_approximate": true,
+      "visibility": "Public"
+    },
+    {
+      "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
+      "forks": 9800,
+      "forks_approximate": true,
+      "full_name": "microsoft/terminal",
+      "id": 100060912,
+      "language": "C++",
+      "language_color": "#f34b7d",
+      "link": "https://github.com/microsoft/terminal",
+      "name": "terminal",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 4,
+      "stars": 106000,
+      "stars_approximate": true,
+      "visibility": "Public"
+    },
+    {
+      "description": "Integrate cutting-edge LLM technology quickly and easily into your apps",
+      "forks": 4900,
+      "forks_approximate": true,
+      "full_name": "microsoft/semantic-kernel",
+      "id": 607289185,
+      "language": "C#",
+      "language_color": "#7355dd",
+      "link": "https://github.com/microsoft/semantic-kernel",
+      "name": "semantic-kernel",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 5,
+      "stars": 28800,
+      "stars_approximate": true,
+      "visibility": "Public"
+    }
+  ],
+  "profile": {
+    "archived_at": null,
+    "archived_utc": null,
+    "avatar_url": "https://avatars.githubusercontent.com/u/6154722?s=200&v=4",
+    "bio": "Open source projects and samples from Microsoft",
+    "company": null,
+    "created_at": "2013-12-10T19:06:48Z",
+    "created_utc": 1386702408,
+    "description": "Open source projects and samples from Microsoft",
+    "email": "opensource@microsoft.com",
+    "followers": 135063,
+    "followers_display_count": 135000,
+    "has_organization_projects": true,
+    "has_repository_projects": true,
+    "id": 6154722,
+    "is_organization": true,
+    "is_sponsorable": false,
+    "is_verified": true,
+    "link": "https://github.com/microsoft",
+    "location": "Redmond, WA",
+    "login": "microsoft",
+    "name": "Microsoft",
+    "node_id": "MDEyOk9yZ2FuaXphdGlvbjYxNTQ3MjI=",
+    "public_gists": 0,
+    "public_repos": 8512,
+    "repos": 8512,
+    "repos_display_count": 0,
+    "twitter_username": "OpenAtMicrosoft",
+    "type": "Organization",
+    "updated_at": "2025-06-06T20:30:56Z",
+    "updated_utc": 1749241856,
+    "website": "https://opensource.microsoft.com"
+  },
+  "readme": {
+    "html": "<p dir=\"auto\"><a href=\"https://github.com/microsoft/.github/blob/main/images/open-at-microsoft.png\" rel=\"noopener noreferrer\" target=\"_blank\"><img src=\"https://github.com/microsoft/.github/raw/main/images/open-at-microsoft.png\" alt=\"Open Source at Microsoft\" style=\"max-width: 100%;\"/></a></p>\n<div class=\"markdown-heading\" dir=\"auto\"><h2 class=\"heading-element\" dir=\"auto\">Get Involved</h2><a aria-label=\"Permalink: Get Involved\" class=\"anchor\" href=\"#get-involved\" id=\"user-content-get-involved\"><svg data-component=\"Octicon\" class=\"octicon octicon-link\" viewBox=\"0 0 16 16\" version=\"1.1\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z\"></path></svg></a></div>\n<p dir=\"auto\">Right now, open communities are building amazing software together, and there are excellent &#34;good first issue&#34; opportunities, if you&#39;re looking to get involved.</p>\n<ul dir=\"auto\">\n<li><a href=\"https://opensource.microsoft.com/projects/\" rel=\"nofollow\">Explore featured projects</a></li>\n<li><a href=\"https://careers.microsoft.com/us/en/search-results?keywords=open%20source\" rel=\"nofollow\">Explore open source jobs at Microsoft</a></li>\n<li><a href=\"https://opensource.microsoft.com/azure-credits\" rel=\"nofollow\">Apply for Azure credits for open source projects</a></li>\n<li>Use <a href=\"https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue\">repository issues</a>\nand not <a href=\"mailto:opensource@microsoft.com\">opensource@microsoft.com</a> to ask questions specific to an individual Microsoft\nrepository.</li>\n</ul>\n<p dir=\"auto\">Visit <a href=\"https://opensource.microsoft.com\" rel=\"nofollow\">opensource.microsoft.com</a> to learn more!</p>\n<hr/>\n<p dir=\"auto\">Microsoft projects adopt the <a href=\"https://opensource.microsoft.com/codeofconduct/\" rel=\"nofollow\">Microsoft Open Source Code of Conduct</a>. For more information see the <a href=\"https://opensource.microsoft.com/codeofconduct/faq/\" rel=\"nofollow\">Code of Conduct FAQ</a>.</p>\n",
+    "link": "https://github.com/microsoft/.github/tree/main/profile/README.md",
+    "text": "Get Involved Right now, open communities are building amazing software together, and there are excellent \"good first issue\" opportunities, if you're looking to get involved. Explore featured projects Explore open source jobs at Microsoft Apply for Azure credits for open source projects Use repository issues and not opensource@microsoft.com to ask questions specific to an individual Microsoft repository. Visit opensource.microsoft.com to learn more! Microsoft projects adopt the Microsoft Open Source Code of Conduct . For more information see the Code of Conduct FAQ ."
+  },
+  "repositories": [
+    {
+      "description": "CLI for testing and evaluating AI agent workflows, custom agents, and skills with repeatable scenarios, graders, evidence, and CI integration.",
+      "forks": 108,
+      "full_name": "microsoft/waza",
+      "issues": 66,
+      "language": "Go",
+      "language_color": "#00ADD8",
+      "link": "https://github.com/microsoft/waza",
+      "name": "waza",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 1,
+      "pull_requests": 15,
+      "stars": 1528,
+      "updated_at": "2026-12-01T20:59:16Z",
+      "updated_utc": 1796158756,
+      "visibility": "Public"
+    },
+    {
+      "description": "The Microsoft community Windows Package Manager manifest repository",
+      "forks": 13702,
+      "full_name": "microsoft/winget-pkgs",
+      "issues": 1400,
+      "link": "https://github.com/microsoft/winget-pkgs",
+      "name": "winget-pkgs",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 2,
+      "pull_requests": 5000,
+      "stars": 11402,
+      "updated_at": "2026-12-01T20:59:14Z",
+      "updated_utc": 1796158754,
+      "visibility": "Public"
+    },
+    {
+      "description": "The Microsoft Xbox Live Developer Tools enables game developers to create their own tools for the Xbox Live service and access ones created by Microsoft.",
+      "forks": 65,
+      "full_name": "microsoft/xbox-live-developer-tools",
+      "issues": 3,
+      "language": "C#",
+      "language_color": "#7355dd",
+      "link": "https://github.com/microsoft/xbox-live-developer-tools",
+      "name": "xbox-live-developer-tools",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 3,
+      "pull_requests": 0,
+      "stars": 153,
+      "updated_at": "2026-12-01T20:58:58Z",
+      "updated_utc": 1796158738,
+      "visibility": "Public"
+    },
+    {
+      "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
+      "forks": 17,
+      "full_name": "microsoft/agent-framework",
+      "issues": 682,
+      "language": "Python",
+      "language_color": "#3572A5",
+      "link": "https://github.com/microsoft/agent-framework",
+      "name": "agent-framework",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 4,
+      "pull_requests": 223,
+      "stars": 83,
+      "updated_at": "2026-12-01T20:58:56Z",
+      "updated_utc": 1796158736,
+      "visibility": "Public"
+    },
+    {
+      "description": "A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your project off right, or upgrade your existing projects to get the most out of GitHub Copilot",
+      "forks": 363,
+      "full_name": "microsoft/hve-core",
+      "issues": 251,
+      "language": "PowerShell",
+      "language_color": "#012456",
+      "link": "https://github.com/microsoft/hve-core",
+      "name": "hve-core",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 5,
+      "pull_requests": 42,
+      "stars": 1654,
+      "updated_at": "2026-12-01T20:58:41Z",
+      "updated_utc": 1796158721,
+      "visibility": "Public"
+    },
+    {
+      "forks": 31,
+      "full_name": "microsoft/azure-linux-dev-tools",
+      "issues": 33,
+      "language": "Go",
+      "language_color": "#00ADD8",
+      "link": "https://github.com/microsoft/azure-linux-dev-tools",
+      "name": "azure-linux-dev-tools",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 6,
+      "pull_requests": 23,
+      "stars": 21,
+      "updated_at": "2026-12-01T20:58:39Z",
+      "updated_utc": 1796158719,
+      "visibility": "Public"
+    },
+    {
+      "description": "Infrastructure for testing computer systems.",
+      "forks": 30,
+      "full_name": "microsoft/HOBL",
+      "issues": 3,
+      "language": "Python",
+      "language_color": "#3572A5",
+      "link": "https://github.com/microsoft/HOBL",
+      "name": "HOBL",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 7,
+      "pull_requests": 20,
+      "stars": 17,
+      "updated_at": "2026-12-01T20:58:38Z",
+      "updated_utc": 1796158718,
+      "visibility": "Public"
+    },
+    {
+      "description": "Declarative orchestration for AI agents, workflows, and governance — Kubernetes for cognition.",
+      "forks": 3,
+      "full_name": "microsoft/kognition",
+      "issues": 3,
+      "language": "Go",
+      "language_color": "#00ADD8",
+      "link": "https://github.com/microsoft/kognition",
+      "name": "kognition",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 8,
+      "pull_requests": 4,
+      "stars": 3,
+      "updated_at": "2026-12-01T20:58:25Z",
+      "updated_utc": 1796158705,
+      "visibility": "Public"
+    },
+    {
+      "description": "A security-focused library OS supporting kernel- and user-mode execution",
+      "forks": 189,
+      "full_name": "microsoft/litebox",
+      "issues": 120,
+      "language": "Rust",
+      "language_color": "#dea584",
+      "link": "https://github.com/microsoft/litebox",
+      "name": "litebox",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 9,
+      "pull_requests": 32,
+      "stars": 3310,
+      "updated_at": "2026-12-01T20:57:56Z",
+      "updated_utc": 1796158676,
+      "visibility": "Public"
+    },
+    {
+      "description": "roosterjs is a framework-independent javascript rich text editor.",
+      "forks": 192,
+      "full_name": "microsoft/roosterjs",
+      "issues": 33,
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "link": "https://github.com/microsoft/roosterjs",
+      "name": "roosterjs",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 10,
+      "pull_requests": 8,
+      "stars": 1310,
+      "updated_at": "2026-12-01T20:57:42Z",
+      "updated_utc": 1796158662,
+      "visibility": "Public"
+    }
+  ],
+  "sponsoring": [
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/9165070?s=70&v=4",
+      "id": 9165070,
+      "link": "https://github.com/App-vNext",
+      "login": "App-vNext"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/91997072?s=70&v=4",
+      "id": 91997072,
+      "link": "https://github.com/wixtoolset",
+      "login": "wixtoolset"
+    }
+  ],
+  "top_languages": [
+    {
+      "color": "#3572A5",
+      "link": "https://github.com/orgs/microsoft/repositories?language=python&type=all",
+      "name": "Python"
+    },
+    {
+      "color": "#7355dd",
+      "link": "https://github.com/orgs/microsoft/repositories?language=c%23&type=all",
+      "name": "C#"
+    },
+    {
+      "color": "#3178c6",
+      "link": "https://github.com/orgs/microsoft/repositories?language=typescript&type=all",
+      "name": "TypeScript"
+    },
+    {
+      "color": "#f1e05a",
+      "link": "https://github.com/orgs/microsoft/repositories?language=javascript&type=all",
+      "name": "JavaScript"
+    },
+    {
+      "color": "#f34b7d",
+      "link": "https://github.com/orgs/microsoft/repositories?language=c%2B%2B&type=all",
+      "name": "C++"
+    }
+  ],
+  "topics": [],
+  "verified_domains": [
+    "opensource.microsoft.com",
+    "microsoft.com"
+  ]
+}

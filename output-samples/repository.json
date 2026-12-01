@@ -1,0 +1,884 @@
+{
+  "community_files": [
+    {
+      "link": "https://github.com/react/react/blob/main/CODE_OF_CONDUCT.md",
+      "name": "CODE_OF_CONDUCT.md",
+      "path": "CODE_OF_CONDUCT.md",
+      "ref": "main",
+      "type": "code_of_conduct"
+    },
+    {
+      "link": "https://github.com/react/react/blob/main/CONTRIBUTING.md",
+      "name": "CONTRIBUTING.md",
+      "path": "CONTRIBUTING.md",
+      "ref": "main",
+      "type": "contributing"
+    },
+    {
+      "link": "https://github.com/react/react/blob/main/LICENSE",
+      "name": "LICENSE",
+      "path": "LICENSE",
+      "ref": "main",
+      "type": "license"
+    },
+    {
+      "link": "https://github.com/react/react/blob/main/SECURITY.md",
+      "name": "SECURITY.md",
+      "path": "SECURITY.md",
+      "ref": "main",
+      "type": "security"
+    }
+  ],
+  "contributors": [
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/63648?s=64&v=4",
+      "link": "https://github.com/sebmarkbage",
+      "login": "sebmarkbage",
+      "name": "Sebastian Markbåge"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/8445?s=64&v=4",
+      "link": "https://github.com/zpao",
+      "login": "zpao",
+      "name": "Paul O’Shannessy"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/810438?s=64&v=4",
+      "link": "https://github.com/gaearon",
+      "login": "gaearon",
+      "name": "dan"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/3624098?s=64&v=4",
+      "link": "https://github.com/acdlite",
+      "login": "acdlite",
+      "name": "Andrew Clark"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/6820?s=64&v=4",
+      "link": "https://github.com/sophiebits",
+      "login": "sophiebits",
+      "name": "Sophie Alpert"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/6425824?s=64&v=4",
+      "link": "https://github.com/josephsavona",
+      "login": "josephsavona",
+      "name": "Joseph Savona"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/1390709?s=64&v=4",
+      "link": "https://github.com/poteto",
+      "login": "poteto",
+      "name": "lauren"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/12292047?s=64&v=4",
+      "link": "https://github.com/eps1lon",
+      "login": "eps1lon",
+      "name": "Sebastian \"Sebbie\" Silbermann"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/9595985?s=64&v=4",
+      "link": "https://github.com/jimfb",
+      "login": "jimfb",
+      "name": "Jim"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/1519870?s=64&v=4",
+      "link": "https://github.com/trueadm",
+      "login": "trueadm",
+      "name": "Dominic Gannaway"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/29597?s=64&v=4",
+      "link": "https://github.com/bvaughn",
+      "login": "bvaughn",
+      "name": "Brian Vaughn"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/34200447?s=64&v=4",
+      "link": "https://github.com/mofeiZ",
+      "login": "mofeiZ"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/565765?s=64&v=4",
+      "link": "https://github.com/gsathya",
+      "login": "gsathya",
+      "name": "Sathya Gunasekaran"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/11849?s=64&v=4",
+      "link": "https://github.com/kassens",
+      "login": "kassens",
+      "name": "Jan Kassens"
+    }
+  ],
+  "contributors_truncated": true,
+  "dependents": [
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/112421600?s=64&v=4",
+      "link": "https://github.com/camiloavilacm",
+      "login": "camiloavilacm"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/86630962?s=64&v=4",
+      "link": "https://github.com/Timothyolubiyi",
+      "login": "Timothyolubiyi"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/41319931?s=64&v=4",
+      "link": "https://github.com/zekariass",
+      "login": "zekariass"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/9794679?s=64&v=4",
+      "link": "https://github.com/AugusDogus",
+      "login": "AugusDogus"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/916280?s=64&v=4",
+      "link": "https://github.com/bcgov",
+      "login": "bcgov"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/49235187?s=64&v=4",
+      "link": "https://github.com/PearlSithebe",
+      "login": "PearlSithebe"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/403598?s=64&v=4",
+      "link": "https://github.com/schmidti159",
+      "login": "schmidti159"
+    },
+    {
+      "avatar_url": "https://avatars.githubusercontent.com/u/149525378?s=64&v=4",
+      "link": "https://github.com/YuvanshPathak",
+      "login": "YuvanshPathak"
+    }
+  ],
+  "dependents_truncated": true,
+  "files": [
+    {
+      "latest_commit": {
+        "committed_at": "2026-01-24T01:16:06Z",
+        "committed_utc": 1769217366,
+        "link": "https://github.com/react/react/commit/a0566250b210499b4c5677f5ac2eedbd71d51a1b",
+        "message": "[repo] init claude config ( #35617 )",
+        "message_html": "<a data-pjax=\"true\" title=\"[repo] init claude config (#35617)\n\n## Overview\n\nAdds a claude setup that works with the nested /compiler setup.\n\nThe constraints are:\n- when working in the root repo, don't use the compiler configs (easy)\n- when working in the compiler/ don't use the parent contigs (hard)\n\nThe first one is easy: there's a claude.md and .claude directory in\n/compiler that is only loaded when you start a session from /compuler.\nThe second one is hard, because if you start a session from /compiler,\nthe parent claude files and skills are loaded.\n\nI was able to deny the permissions to the parent skills in\nsettings.json, but the descriptions are still loaded into context and I\ndon't think that's avoidable.\n\nTo keep the parent claude file out of context, I created a hook hack: I\nmoved all the non-compiler claude file context to instructions.md and\nadded a SessionStart hook to cat the file into context if the cwd isn't\nthe /compiler. Works well, but won't show it as part of the `/context`\nslash command.\n\n\n## Skills\n\nI also added a number of skills specific to the React repo:\n\n| Skill | Description |\n|-------|-------------|\n| `/extract-errors` |  `yarn extract-errors` |\n| `/feature-flags` | how feature flags work and `@gate`  |\n| `/fix` | linc and prettier |\n| `/flags` | `yarn flags` |\n| `/flow` | `yarn flow &lt;variant&gt;` |\n| `/test` | `yarn test-*` |\n| `/verify` | `run all the lints/tests/flow to verify` |\n\n### Example: Flow\n\n| before | after |\n|-----|-----|\n| &lt;img width=&quot;1076&quot; height=&quot;442&quot; alt=&quot;flow-before&quot;\nsrc=&quot;https://github.com/user-attachments/assets/73eec143-d0af-4771-b501-c9dc29cc09ac&quot;\n/&gt; | &lt;img width=&quot;1076&quot; height=&quot;273&quot; alt=&quot;flow-after&quot;\nsrc=&quot;https://github.com/user-attachments/assets/292d33af-1d98-4252-9c08-744b33e88b86&quot;\n/&gt; |\n\n### Example: Tests\n\n| before | after |\n|-----|-----|\n| &lt;img width=&quot;1048&quot; height=&quot;607&quot; alt=&quot;test-before&quot;\nsrc=&quot;https://github.com/user-attachments/assets/aa558ccf-2cee-4d22-b1f1-e4221c5a59dd&quot;\n/&gt; | &lt;img width=&quot;1075&quot; height=&quot;359&quot; alt=&quot;test-after&quot;\nsrc=&quot;https://github.com/user-attachments/assets/eb795392-6f46-403f-b9bb-8851ed790165&quot;\n/&gt; |\" class=\"Link--secondary\" href=\"/react/react/commit/a0566250b210499b4c5677f5ac2eedbd71d51a1b\">[repo] init claude config (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"3849401873\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/35617\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/35617/hovercard\" href=\"https://github.com/react/react/pull/35617\">#35617</a><a data-pjax=\"true\" title=\"[repo] init claude config (#35617)\n\n## Overview\n\nAdds a claude setup that works with the nested /compiler setup.\n\nThe constraints are:\n- when working in the root repo, don't use the compiler configs (easy)\n- when working in the compiler/ don't use the parent contigs (hard)\n\nThe first one is easy: there's a claude.md and .claude directory in\n/compiler that is only loaded when you start a session from /compuler.\nThe second one is hard, because if you start a session from /compiler,\nthe parent claude files and skills are loaded.\n\nI was able to deny the permissions to the parent skills in\nsettings.json, but the descriptions are still loaded into context and I\ndon't think that's avoidable.\n\nTo keep the parent claude file out of context, I created a hook hack: I\nmoved all the non-compiler claude file context to instructions.md and\nadded a SessionStart hook to cat the file into context if the cwd isn't\nthe /compiler. Works well, but won't show it as part of the `/context`\nslash command.\n\n\n## Skills\n\nI also added a number of skills specific to the React repo:\n\n| Skill | Description |\n|-------|-------------|\n| `/extract-errors` |  `yarn extract-errors` |\n| `/feature-flags` | how feature flags work and `@gate`  |\n| `/fix` | linc and prettier |\n| `/flags` | `yarn flags` |\n| `/flow` | `yarn flow &lt;variant&gt;` |\n| `/test` | `yarn test-*` |\n| `/verify` | `run all the lints/tests/flow to verify` |\n\n### Example: Flow\n\n| before | after |\n|-----|-----|\n| &lt;img width=&quot;1076&quot; height=&quot;442&quot; alt=&quot;flow-before&quot;\nsrc=&quot;https://github.com/user-attachments/assets/73eec143-d0af-4771-b501-c9dc29cc09ac&quot;\n/&gt; | &lt;img width=&quot;1076&quot; height=&quot;273&quot; alt=&quot;flow-after&quot;\nsrc=&quot;https://github.com/user-attachments/assets/292d33af-1d98-4252-9c08-744b33e88b86&quot;\n/&gt; |\n\n### Example: Tests\n\n| before | after |\n|-----|-----|\n| &lt;img width=&quot;1048&quot; height=&quot;607&quot; alt=&quot;test-before&quot;\nsrc=&quot;https://github.com/user-attachments/assets/aa558ccf-2cee-4d22-b1f1-e4221c5a59dd&quot;\n/&gt; | &lt;img width=&quot;1075&quot; height=&quot;359&quot; alt=&quot;test-after&quot;\nsrc=&quot;https://github.com/user-attachments/assets/eb795392-6f46-403f-b9bb-8851ed790165&quot;\n/&gt; |\" class=\"Link--secondary\" href=\"/react/react/commit/a0566250b210499b4c5677f5ac2eedbd71d51a1b\">)</a>",
+        "sha": "a0566250b210499b4c5677f5ac2eedbd71d51a1b"
+      },
+      "link": "https://github.com/react/react/tree/main/.claude",
+      "name": ".claude",
+      "path": ".claude",
+      "type": "directory"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2025-08-28T22:33:12Z",
+        "committed_utc": 1756420392,
+        "link": "https://github.com/react/react/commit/6b49c449b6d32dcfb846559fd422ff67055b8923",
+        "message": "Update Code Sandbox CI to Node 20 to Match .nvmrc ( #34329 )",
+        "message_html": "<a data-pjax=\"true\" title=\"Update Code Sandbox CI to Node 20 to Match .nvmrc (#34329)\n\n## Summary\nUpdate the CodeSandbox CI configuration to use Node 20 instead of Node\n18, so that it matches the Node version specified in .nvmrc. This\nensures consistency between local development environments and CI\nbuilds, reducing the risk of version-related build issues.\n\nCloses #34328\n\n## How did you test this change?\n- Verified that .nvmrc specifies Node 20 and .codesandbox/ci.json is\nupdated accordingly.\n- Locally switched to Node 20 using nvm use 20 and successfully ran\nbuild scripts for all packages: `react`, `react-dom`,\n`react-server-dom-webpack`, and `scheduler`.\n- Confirmed there are no Node 20–specific build errors or warnings\nlocally.\n- CI on the feature branch will now run with Node 20, and all builds are\nexpected to succeed.\" class=\"Link--secondary\" href=\"/react/react/commit/6b49c449b6d32dcfb846559fd422ff67055b8923\">Update Code Sandbox CI to Node 20 to Match .nvmrc (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"3364115601\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/34329\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/34329/hovercard\" href=\"https://github.com/react/react/pull/34329\">#34329</a><a data-pjax=\"true\" title=\"Update Code Sandbox CI to Node 20 to Match .nvmrc (#34329)\n\n## Summary\nUpdate the CodeSandbox CI configuration to use Node 20 instead of Node\n18, so that it matches the Node version specified in .nvmrc. This\nensures consistency between local development environments and CI\nbuilds, reducing the risk of version-related build issues.\n\nCloses #34328\n\n## How did you test this change?\n- Verified that .nvmrc specifies Node 20 and .codesandbox/ci.json is\nupdated accordingly.\n- Locally switched to Node 20 using nvm use 20 and successfully ran\nbuild scripts for all packages: `react`, `react-dom`,\n`react-server-dom-webpack`, and `scheduler`.\n- Confirmed there are no Node 20–specific build errors or warnings\nlocally.\n- CI on the feature branch will now run with Node 20, and all builds are\nexpected to succeed.\" class=\"Link--secondary\" href=\"/react/react/commit/6b49c449b6d32dcfb846559fd422ff67055b8923\">)</a>",
+        "sha": "6b49c449b6d32dcfb846559fd422ff67055b8923"
+      },
+      "link": "https://github.com/react/react/tree/main/.codesandbox",
+      "name": ".codesandbox",
+      "path": ".codesandbox",
+      "type": "directory"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-11-05T16:01:55Z",
+        "committed_utc": 1793894515,
+        "link": "https://github.com/react/react/commit/2363bc2b85edc36889a739f3581a879eb75f4fb8",
+        "message": "[ci] fix Flight npm validation and check browser cache hits ( #38122 )",
+        "message_html": "<a data-pjax=\"true\" title=\"[ci] fix Flight npm validation and check browser cache hits (#38122)\n\n## Summary\n\nFix the Flight fixture CI failure after #38104: `npx playwright install\n--with-deps chromium` fails with `Invalid property &quot;devEngines.node&quot;`.\nUse npm's supported `devEngines.runtime` schema and allow the Node 20\nand 24 versions tested by CI.\n\nThe final PR's [Node 24\njob](https://github.com/react/react/actions/runs/41731404873/job/126250512522)\nrestored the browser cache and skipped installation; the [main\njob](https://github.com/react/react/actions/runs/42049403205/job/127323383926)\nmissed that cache and exposed the error. Both used Node 24.22.1 and npm\n11.19.1.\n\nRun `npx --offline playwright --version` before looking up the browser\ncache so npm validates the fixture even on cache hits. Keep browser and\nsystem dependency installation conditional to avoid adding that work to\nevery run. Also isolate Flight browser caches by Node configuration and\n`.nvmrc` so each configuration exercises installation after a Node\nupdate.\n\n## How did you test this change?\n\n- Reproduced the original npm validation error and confirmed the\ncorrected schema accepts Node 20.19.0 and 24.22.1.\n- Verified `npx --offline playwright --version` succeeds with the fix\nand fails with the original package.json, using the same installed\ndependencies.\n- Timed five version checks on macOS with Node 24.22.1/npm 11.19.1:\nmedian 0.327 seconds. This measures the validation check, not Linux\nsystem dependency installation.\n- Parsed the workflow YAML and checked that npm validation is\nunconditional while browser installation remains conditional.\n- Package JSON formatting (`json-stringify`) and `git diff --check`\npass. Full Linux CI has not run locally.\" class=\"Link--secondary\" href=\"/react/react/commit/2363bc2b85edc36889a739f3581a879eb75f4fb8\">[ci] fix Flight npm validation and check browser cache hits (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6226565749\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/38122\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/38122/hovercard\" href=\"https://github.com/react/react/pull/38122\">#38122</a><a data-pjax=\"true\" title=\"[ci] fix Flight npm validation and check browser cache hits (#38122)\n\n## Summary\n\nFix the Flight fixture CI failure after #38104: `npx playwright install\n--with-deps chromium` fails with `Invalid property &quot;devEngines.node&quot;`.\nUse npm's supported `devEngines.runtime` schema and allow the Node 20\nand 24 versions tested by CI.\n\nThe final PR's [Node 24\njob](https://github.com/react/react/actions/runs/41731404873/job/126250512522)\nrestored the browser cache and skipped installation; the [main\njob](https://github.com/react/react/actions/runs/42049403205/job/127323383926)\nmissed that cache and exposed the error. Both used Node 24.22.1 and npm\n11.19.1.\n\nRun `npx --offline playwright --version` before looking up the browser\ncache so npm validates the fixture even on cache hits. Keep browser and\nsystem dependency installation conditional to avoid adding that work to\nevery run. Also isolate Flight browser caches by Node configuration and\n`.nvmrc` so each configuration exercises installation after a Node\nupdate.\n\n## How did you test this change?\n\n- Reproduced the original npm validation error and confirmed the\ncorrected schema accepts Node 20.19.0 and 24.22.1.\n- Verified `npx --offline playwright --version` succeeds with the fix\nand fails with the original package.json, using the same installed\ndependencies.\n- Timed five version checks on macOS with Node 24.22.1/npm 11.19.1:\nmedian 0.327 seconds. This measures the validation check, not Linux\nsystem dependency installation.\n- Parsed the workflow YAML and checked that npm validation is\nunconditional while browser installation remains conditional.\n- Package JSON formatting (`json-stringify`) and `git diff --check`\npass. Full Linux CI has not run locally.\" class=\"Link--secondary\" href=\"/react/react/commit/2363bc2b85edc36889a739f3581a879eb75f4fb8\">)</a>",
+        "sha": "2363bc2b85edc36889a739f3581a879eb75f4fb8"
+      },
+      "link": "https://github.com/react/react/tree/main/.github",
+      "name": ".github",
+      "path": ".github",
+      "type": "directory"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-11-17T12:56:07Z",
+        "committed_utc": 1794920167,
+        "link": "https://github.com/react/react/commit/a8342585c75bebaaca5d73e3724f4744e940ec09",
+        "message": "[React Compiler] fix: don't outline 'use no memo' functions and don't…",
+        "message_html": "<a data-pjax=\"true\" title=\"[React Compiler] fix: don&#39;t outline &#39;use no memo&#39; functions and don&#39;t recurse into them (#38278)\n\n&gt; [!NOTE]\n&gt; This pull request was authored by AI on behalf of @tjzel.\n\n&gt; [!IMPORTANT]\n&gt; This reopens #36983, which the stale bot closed on 2026-11-15 after it\ngot no review. It is the same branch with the same change, now merged\nwith the latest `main`. I could not reopen the original pull request\nmyself, so I opened this one instead.\n\n## Human track\n\n### Why\n\nThis is a bug fix. The function outlining pass of React Compiler goes\ninto functions that are marked with `&#39;use no memo&#39;` (or `&#39;use no\nforget&#39;`) and outlines the functions inside them. A function with an\nopt-out directive should not be changed by the compiler.\n\n### How\n\nThe outlining pass now checks the directives of each function expression\nand object method it visits. When the function has an opt-out directive,\nthe pass skips it: it does not outline the function and does not go into\nit, so the functions inside it stay in place too.\n\nThe change is made in both implementations of the pass, the TypeScript\none and the Rust one. The Rust list of opt-out directives moved to the\nHIR crate, so that the outlining pass can use the same list as the entry\npoint.\n\n### Testing\n\nExisting fixtures did not cover this case, so I added two:\n\n- `outline-functions-skip-use-no-memo`: an arrow function with `&#39;use no\nmemo&#39;` next to a plain arrow function. Only the plain one is outlined.\n- `outline-functions-skip-object-method-use-no-memo`: an object method\nwith `&#39;use no memo&#39;` that has an inner function. Nothing is outlined.\n\nRun locally on this branch after the merge with `main`:\n\n- Both fixtures pass with the TypeScript backend (`yarn snap -p\n&#39;outline-functions-skip*&#39;`).\n- Both fixtures pass with the Rust backend (`yarn snap --rust -p\n&#39;outline-functions-skip*&#39;`).\n- `cargo check` passes for the three changed crates.\n\nI did not run the full compiler test suite locally. CI covers it.\n\n### Performance\n\nNo measurement was done. The change adds one directive check for each\nfunction expression and object method that the outlining pass visits,\nand it removes work for functions that are opted out.\n\n### Alternatives\n\nNo other approach was tried. The check is placed in the outlining pass\nbecause that pass is the one that visits nested functions on its own.\n\n## Agent track\n\n&lt;details&gt;\n&lt;summary&gt;Details for agents&lt;/summary&gt;\n\n### Relation to #36983\n\n- Same head branch: `tjzel:@tjzel/opt-out-outline`.\n- #36983 was marked stale on 2026-11-08 and closed by `github-actions`\non 2026-11-15. It had no review.\n- Reopening #36983 as the author failed with `Could not open the pull\nrequest. (reopenPullRequest)`.\n- Since #36983, the branch only got merge commits from `main`. There\nwere no conflicts.\n\n### Changed files\n\n-\n`compiler/packages/babel-plugin-react-compiler/src/Optimization/OutlineFunctions.ts`:\nbefore the recursive call for `FunctionExpression` and `ObjectMethod`,\n`continue` when `value.loweredFunc.func.directives` has an entry of\n`OPT_OUT_DIRECTIVES` (imported from `../Entrypoint`). The `continue`\nalso skips the outlining branch below the recursion.\n-\n`compiler/crates/react_compiler_optimization/src/outline_functions.rs`:\nthe same check in the `InstructionValue::FunctionExpression` arm (before\nthe outlining conditions) and in the `InstructionValue::ObjectMethod`\narm (before `Action::Recurse`).\n- `compiler/crates/react_compiler_hir/src/lib.rs`: new `pub const\nOPT_OUT_DIRECTIVES: &amp;[&amp;str] = &amp;[&quot;use no forget&quot;, &quot;use no memo&quot;];`.\n- `compiler/crates/react_compiler/src/entrypoint/program.rs`: the\nprivate `OPT_OUT_DIRECTIVES` constant is removed and imported from\n`react_compiler_hir`.\n-\n`compiler/packages/babel-plugin-react-compiler/docs/passes/37-outlineFunctions.md`:\ndocuments the new input condition and adds an &quot;Opt-Out Directives&quot;\nexample.\n- Four fixture files (`.js` and `.expect.md` for each of the two\nfixtures) in\n`compiler/packages/babel-plugin-react-compiler/src/__tests__/fixtures/compiler/`.\n\n### Fixture inputs\n\n`outline-functions-skip-use-no-memo.js`:\n\n```js\nfunction Component(props) {\n  const optedOut = x =&gt; {\n    &#39;use no memo&#39;;\n    const inner = y =&gt; y + 1;\n    return inner(x);\n  };\n  const outlined = x =&gt; x * 2;\n  return [optedOut(props.value), outlined(props.value)];\n}\n```\n\n`outline-functions-skip-object-method-use-no-memo.js`:\n\n```js\nfunction Component(props) {\n  const obj = {\n    process(x) {\n      &#39;use no memo&#39;;\n      const inner = y =&gt; y + 1;\n      return inner(x);\n    },\n  };\n  return obj.process(props.value);\n}\n```\n\n### Local test results\n\n```\n$ yarn snap -p &#39;outline-functions-skip*&#39; -v\n PASS  outline-functions-skip-use-no-memo\n PASS  outline-functions-skip-object-method-use-no-memo\n2 Tests, 2 Passed, 0 Failed\n\n$ yarn snap --rust -p &#39;outline-functions-skip*&#39; -v\n PASS  outline-functions-skip-use-no-memo\n PASS  outline-functions-skip-object-method-use-no-memo\n2 Tests, 2 Passed, 0 Failed\n\n$ cargo check -p react_compiler -p react_compiler_hir -p react_compiler_optimization\nFinished `dev` profile\n```\n\nThese ran with Node 22.14.0, while `.nvmrc` asks for 24.22.1. The `main`\ncommits merged after these runs do not change compiler sources (only\n`compiler/apps/playground/yarn.lock` under `compiler/`).\n\n### Not verified\n\n- The full `yarn snap` suite and the full Rust test suite were not run\nlocally.\n- No benchmark was run.\n\n&lt;/details&gt;\" class=\"Link--secondary\" href=\"/react/react/commit/a8342585c75bebaaca5d73e3724f4744e940ec09\">[React Compiler] fix: don't outline 'use no memo' functions and don't…</a>",
+        "sha": "a8342585c75bebaaca5d73e3724f4744e940ec09"
+      },
+      "link": "https://github.com/react/react/tree/main/compiler",
+      "name": "compiler",
+      "path": "compiler",
+      "type": "directory"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-11-16T18:47:53Z",
+        "committed_utc": 1794854873,
+        "link": "https://github.com/react/react/commit/01c059f4c983000021c8b152ac040ea6b5989834",
+        "message": "Upgrade @playwright/test to 1.65.1 across the repo ( #38263 )",
+        "message_html": "<a data-pjax=\"true\" title=\"Upgrade @playwright/test to 1.65.1 across the repo (#38263)\n\nFixes\n```\nFailed to install browsers\nError: ERROR: Playwright does not support chromium on ubuntu26.04-x64\n```\n--\nhttps://github.com/react/react/actions/runs/43270221034/job/131397237559?pr=38135#step:8:9\n\n\nBumps `@playwright/test` to `^1.65.1` (latest) everywhere it's declared.\n\nIt was already bumped to 1.65.0 in React DevTools inline. Other\nworktrees still used older versions that are not compatible with Ubuntu\n26 so we need to update them as well.\n\nNow the version is consistent across the repo.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\n---------\n\nCo-authored-by: Claude Code (claude-code/moonshotai/kimi-k3[1m]) &lt;noreply@anthropic.com&gt;\" class=\"Link--secondary\" href=\"/react/react/commit/01c059f4c983000021c8b152ac040ea6b5989834\">Upgrade @playwright/test to 1.65.1 across the repo (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6426294224\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/38263\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/38263/hovercard\" href=\"https://github.com/react/react/pull/38263\">#38263</a><a data-pjax=\"true\" title=\"Upgrade @playwright/test to 1.65.1 across the repo (#38263)\n\nFixes\n```\nFailed to install browsers\nError: ERROR: Playwright does not support chromium on ubuntu26.04-x64\n```\n--\nhttps://github.com/react/react/actions/runs/43270221034/job/131397237559?pr=38135#step:8:9\n\n\nBumps `@playwright/test` to `^1.65.1` (latest) everywhere it's declared.\n\nIt was already bumped to 1.65.0 in React DevTools inline. Other\nworktrees still used older versions that are not compatible with Ubuntu\n26 so we need to update them as well.\n\nNow the version is consistent across the repo.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\n---------\n\nCo-authored-by: Claude Code (claude-code/moonshotai/kimi-k3[1m]) &lt;noreply@anthropic.com&gt;\" class=\"Link--secondary\" href=\"/react/react/commit/01c059f4c983000021c8b152ac040ea6b5989834\">)</a>",
+        "sha": "01c059f4c983000021c8b152ac040ea6b5989834"
+      },
+      "link": "https://github.com/react/react/tree/main/fixtures",
+      "name": "fixtures",
+      "path": "fixtures",
+      "type": "directory"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-09-22T15:07:13Z",
+        "committed_utc": 1790089633,
+        "link": "https://github.com/react/react/commit/f8e63c66452d5213aa292eb06ab44bd0803217d1",
+        "message": "[Flight] Preserve leading U+FEFF in text rows ( #37625 )",
+        "message_html": "<a data-pjax=\"true\" title=\"[Flight] Preserve leading `U+FEFF` in text rows (#37625)\n\nThe Flight client dropped a leading `U+FEFF` from outlined text rows\nwhen it decoded binary input. `TextDecoder` consumed the character as an\nencoding signature, even though it was part of the serialized string.\nBoth the Node and Web decoders now use `ignoreBOM: true` to preserve it.\n\nRegression tests cover one and two leading U+FEFF characters with normal\nchunks and with every UTF-8 byte delivered separately. They also include\nan inline-string control. The global `TextDecoder` Flow declaration now\nmakes `fatal` optional and declares `ignoreBOM`, matching the API.\" class=\"Link--secondary\" href=\"/react/react/commit/f8e63c66452d5213aa292eb06ab44bd0803217d1\">[Flight] Preserve leading</a> <code><a data-pjax=\"true\" title=\"[Flight] Preserve leading `U+FEFF` in text rows (#37625)\n\nThe Flight client dropped a leading `U+FEFF` from outlined text rows\nwhen it decoded binary input. `TextDecoder` consumed the character as an\nencoding signature, even though it was part of the serialized string.\nBoth the Node and Web decoders now use `ignoreBOM: true` to preserve it.\n\nRegression tests cover one and two leading U+FEFF characters with normal\nchunks and with every UTF-8 byte delivered separately. They also include\nan inline-string control. The global `TextDecoder` Flow declaration now\nmakes `fatal` optional and declares `ignoreBOM`, matching the API.\" class=\"Link--secondary\" href=\"/react/react/commit/f8e63c66452d5213aa292eb06ab44bd0803217d1\">U+FEFF</a></code> <a data-pjax=\"true\" title=\"[Flight] Preserve leading `U+FEFF` in text rows (#37625)\n\nThe Flight client dropped a leading `U+FEFF` from outlined text rows\nwhen it decoded binary input. `TextDecoder` consumed the character as an\nencoding signature, even though it was part of the serialized string.\nBoth the Node and Web decoders now use `ignoreBOM: true` to preserve it.\n\nRegression tests cover one and two leading U+FEFF characters with normal\nchunks and with every UTF-8 byte delivered separately. They also include\nan inline-string control. The global `TextDecoder` Flow declaration now\nmakes `fatal` optional and declares `ignoreBOM`, matching the API.\" class=\"Link--secondary\" href=\"/react/react/commit/f8e63c66452d5213aa292eb06ab44bd0803217d1\">in text rows (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"5448347422\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/37625\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/37625/hovercard\" href=\"https://github.com/react/react/pull/37625\">#37625</a><a data-pjax=\"true\" title=\"[Flight] Preserve leading `U+FEFF` in text rows (#37625)\n\nThe Flight client dropped a leading `U+FEFF` from outlined text rows\nwhen it decoded binary input. `TextDecoder` consumed the character as an\nencoding signature, even though it was part of the serialized string.\nBoth the Node and Web decoders now use `ignoreBOM: true` to preserve it.\n\nRegression tests cover one and two leading U+FEFF characters with normal\nchunks and with every UTF-8 byte delivered separately. They also include\nan inline-string control. The global `TextDecoder` Flow declaration now\nmakes `fatal` optional and declares `ignoreBOM`, matching the API.\" class=\"Link--secondary\" href=\"/react/react/commit/f8e63c66452d5213aa292eb06ab44bd0803217d1\">)</a>",
+        "sha": "f8e63c66452d5213aa292eb06ab44bd0803217d1"
+      },
+      "link": "https://github.com/react/react/tree/main/flow-typed",
+      "name": "flow-typed",
+      "path": "flow-typed",
+      "type": "directory"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-12-01T15:01:41Z",
+        "committed_utc": 1796137301,
+        "link": "https://github.com/react/react/commit/f732f2ad70f3334c7631b4cf7da413b0471521ea",
+        "message": "[Flight] Stop adding rows once a render's last task completes ( #38401 )",
+        "message_html": "<a data-pjax=\"true\" title=\"[Flight] Stop adding rows once a render's last task completes (#38401)\n\nWork outside a task can still add rows to a Flight render: a weak\nthenable that settles, a hint from `preload()`, a DEV console log, or a\nLedger write from an async continuation that outlives the render. Until\nnow these were accepted until the destination was closed, so whether\nthey reached the bytes depended on how fast the destination drained and\nwhen it was attached. A render that wasn't piped yet, or a prerender\nwhose prelude hadn't been read, could pick up rows long after its last\ntask had completed.\n\nNow they're accepted only while the render has a task pending. Once the\nlast task completes, the render's rows are fixed, and writing them only\ndrains what's already queued. Writes made while a render is aborting are\nstill accepted, since the tasks being aborted are still pending.\n\nThis is the contract weak thenables were meant to have: a weak thenable\ndoesn't hold the stream open, so it gets in only while something else\ndoes. A thenable that notifies its listeners synchronously is still\nguaranteed delivery of any value it settles with before the last task\ncompletes.\n\nIt also keeps a tee in step with the bytes. A tee closes once every row\nhas been emitted, without waiting for the rows to be written, so a row\nadded after that point reached the bytes but not the tee. SSR then left\na weak reference pending forever where the browser resolved it, which\ncould cause a hydration mismatch.\" class=\"Link--secondary\" href=\"/react/react/commit/f732f2ad70f3334c7631b4cf7da413b0471521ea\">[Flight] Stop adding rows once a render's last task completes (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6631679693\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/38401\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/38401/hovercard\" href=\"https://github.com/react/react/pull/38401\">#38401</a><a data-pjax=\"true\" title=\"[Flight] Stop adding rows once a render's last task completes (#38401)\n\nWork outside a task can still add rows to a Flight render: a weak\nthenable that settles, a hint from `preload()`, a DEV console log, or a\nLedger write from an async continuation that outlives the render. Until\nnow these were accepted until the destination was closed, so whether\nthey reached the bytes depended on how fast the destination drained and\nwhen it was attached. A render that wasn't piped yet, or a prerender\nwhose prelude hadn't been read, could pick up rows long after its last\ntask had completed.\n\nNow they're accepted only while the render has a task pending. Once the\nlast task completes, the render's rows are fixed, and writing them only\ndrains what's already queued. Writes made while a render is aborting are\nstill accepted, since the tasks being aborted are still pending.\n\nThis is the contract weak thenables were meant to have: a weak thenable\ndoesn't hold the stream open, so it gets in only while something else\ndoes. A thenable that notifies its listeners synchronously is still\nguaranteed delivery of any value it settles with before the last task\ncompletes.\n\nIt also keeps a tee in step with the bytes. A tee closes once every row\nhas been emitted, without waiting for the rows to be written, so a row\nadded after that point reached the bytes but not the tee. SSR then left\na weak reference pending forever where the browser resolved it, which\ncould cause a hydration mismatch.\" class=\"Link--secondary\" href=\"/react/react/commit/f732f2ad70f3334c7631b4cf7da413b0471521ea\">)</a>",
+        "sha": "f732f2ad70f3334c7631b4cf7da413b0471521ea"
+      },
+      "link": "https://github.com/react/react/tree/main/packages",
+      "name": "packages",
+      "path": "packages",
+      "type": "directory"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-11-30T15:32:06Z",
+        "committed_utc": 1796052726,
+        "link": "https://github.com/react/react/commit/2a3c4b0abbac00defaf0237b11807f43130f6c32",
+        "message": "[Flight] Let a Flight Client in the same process read a render throug…",
+        "message_html": "<a data-pjax=\"true\" title=\"[Flight] Let a Flight Client in the same process read a render through a tee (#38312)\n\nBehind `enableFlightTee` (experimental only). The previous PR in this\nstack lets a Flight render hand every row to a tee. This adds the\nreader: the Flight Client creates a tee with `createTee`, and calls\n`createFromTee` to get the root.\n\n```js\n// Reader, before the Flight render starts\nconst tee = createTee(serverConsumerManifest, options);\n\n// Flight render\nrenderToPipeableStream(model, clientManifest, {tee});\n\n// Reader, inside the Fizz render\nconst root = createFromTee(tee);\n```\n\nRows still go through the client&#39;s existing row parser, so for SSR this\nonly skips the stream, the encoding and decoding, and the event loop\nhops between the two renders. Building the SSR value directly, without\nthe parse, is the next step. It&#39;s split this way so the lifecycle and\ncontext changes land while the data path is still the one the browser\nuses. A string row goes through the same function that reads a string\nchunk from a stream. A text or binary row arrives without its framing,\nand the client copies the bytes, as reading them from a stream would.\n\nHints and client module preinits are dispatched to the ambient Fizz\nrequest, which the client finds through AsyncLocalStorage. The tee&#39;s\nrows arrive in the Flight render&#39;s context. So until `createFromTee` is\ncalled, they&#39;re buffered, and from then on they run in a snapshot of the\nreader&#39;s context. Where `AsyncLocalStorage.snapshot()` isn&#39;t available,\na resource bound to the reader&#39;s context captures it instead. Once the\nrender closes or fails, nothing else arrives in the Flight render&#39;s\ncontext, so the response lets go of the reader&#39;s context.\n\nThis also fixes a bug that the byte path has when both renders run in\none process: a hint that arrives after the shell has been parsed is\nhandled inside the Flight render&#39;s flush, and Fizz drops it.\n\nWith `replayConsoleLogs`, the reader replays a Server Component&#39;s log in\nDEV while the server is still emitting it. The server doesn&#39;t record\nthat replay as another log of its own.\n\nResources now reach Fizz in the order the server asked for them. Before,\neach flush wrote import rows ahead of hint rows. Nothing depends on that\norder.\n\nIf the client fails to read a row, such as an import of a module missing\nfrom its manifest, its response errors, as it would reading a broken\nstream. The render doesn&#39;t see it.\n\nA tee has one reader. Any other reader of the same render reads the\nbytes. Misuse throws: reading before the tee has been passed to a\nrender, or reading it twice.\n\nOnly builds used with SSR route hints and module preinits through a\nreader&#39;s context, so browser builds don&#39;t carry that code. Only the\nTurbopack Node entry points are wired up for now.\n\nToday the two renders share one thread but keep separate schedules.\nFlight runs every queued task and finishes serializing each row before\nFizz gets a turn, so producing the bytes for the browser competes with\nSSR for the same time. With the tee in place, the schedules can be\nintegrated more closely. These are options we can consider once the\nvalue path lands:\n\n- Hold Fizz back while Flight still has ready work, so Fizz doesn&#39;t\nretry between passes and suspend on rows that are about to arrive.\n- Let Fizz pull: when Fizz waits on a row, run that row&#39;s task first,\nfrom Fizz&#39;s stack.\n- Defer `stringify` and encoding to flush, since SSR no longer reads the\nwire output.\n\nCo-authored-by: Dan Abramov &lt;dan.abramov@gmail.com&gt;\" class=\"Link--secondary\" href=\"/react/react/commit/2a3c4b0abbac00defaf0237b11807f43130f6c32\">[Flight] Let a Flight Client in the same process read a render throug…</a>",
+        "sha": "2a3c4b0abbac00defaf0237b11807f43130f6c32"
+      },
+      "link": "https://github.com/react/react/tree/main/scripts",
+      "name": "scripts",
+      "path": "scripts",
+      "type": "directory"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2024-11-04T20:30:02Z",
+        "committed_utc": 1730752202,
+        "link": "https://github.com/react/react/commit/33c7bd9ae3b4f998a477fe0ea8ebdf2f2ee8a144",
+        "message": "Remove trim_trailing_whitespace from editorconfig ( #31413 )",
+        "message_html": "<a data-pjax=\"true\" title=\"Remove trim_trailing_whitespace from editorconfig (#31413)\n\nThis setting breaks `toMatchInlineSnapshot` by removing whitespace in\r\nsnapshots.\" class=\"Link--secondary\" href=\"/react/react/commit/33c7bd9ae3b4f998a477fe0ea8ebdf2f2ee8a144\">Remove trim_trailing_whitespace from editorconfig (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"2633743087\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/31413\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/31413/hovercard\" href=\"https://github.com/react/react/pull/31413\">#31413</a><a data-pjax=\"true\" title=\"Remove trim_trailing_whitespace from editorconfig (#31413)\n\nThis setting breaks `toMatchInlineSnapshot` by removing whitespace in\r\nsnapshots.\" class=\"Link--secondary\" href=\"/react/react/commit/33c7bd9ae3b4f998a477fe0ea8ebdf2f2ee8a144\">)</a>",
+        "sha": "33c7bd9ae3b4f998a477fe0ea8ebdf2f2ee8a144"
+      },
+      "link": "https://github.com/react/react/blob/main/.editorconfig",
+      "name": ".editorconfig",
+      "path": ".editorconfig",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-08-03T15:32:51Z",
+        "committed_utc": 1785771171,
+        "link": "https://github.com/react/react/commit/7dfc7ccd12d0294debc69b9b9b4e9dd1fd42e08a",
+        "message": "[DevTools] Remove the dead Timeline profiler code ( #37187 )",
+        "message_html": "<a data-pjax=\"true\" title=\"[DevTools] Remove the dead Timeline profiler code (#37187)\n\n## Summary\n\nWith the tab gone, everything that fed it is unreachable. This deletes\n`packages/react-devtools-timeline` (74 files) and the backend that\nproduced its data, `backend/profilingHooks.js`, along with\n`SidebarEventInfo`, the two timeline test suites, the `timelineData`\nsnapshot serializer, and the scheduling-profiler fixture.\n\nIt also unwires the plumbing that only existed to carry timeline data:\n`recordTimeline` across the reload-and-profile path (hook →\nsessionStorage → agent → renderer), `timelineData` on\n`ProfilingDataBackend` and the profile export, the `supportsTimeline`\nStore config, the `rootSupportsTimelineProfiling` capability, the\n`DevToolsProfilingHooks` type and the `ReactRenderer` members DevTools\nused to inject it, the 40 `--color-timeline-*` theme variables in both\nthemes plus the orphaned `--color-scroll-caret`, and `hook.js`'s\ninternal-module-range tracking with its `react-devtools-facade` stubs.\n\n`yarn.lock` is regenerated: 52 distinct package-versions and 68\nrequirement specs drop out, with no additions and no version changes to\nanything that remains.\n\n## Deliberate non-changes\n\n- **`PROFILER_EXPORT_VERSION` stays at 5.**\n`prepareProfilingDataFrontendFromExport` compares versions with `!==`,\nso a bump would reject every profile anyone has already saved.\n`timelineData` was an optional key, so dropping it is invisible in both\ndirections.\n- **Profiling flag bit `0b010` is retired, not reused**, and the\nconstant is replaced by a comment saying so. Shipped backends keep\nsetting it, so renumbering `PROFILING_FLAG_PERFORMANCE_TRACKS_SUPPORT`\ninto that slot would make a new frontend misread older backends as\ntracks-capable.\n- **The `displayName` properties on DevTools' cache thenables are\nkept.** They look timeline-only, but `ReactFiberThenable` reads\n`thenable.displayName` to name I/O in async debug info, which feeds the\nPerformance tracks. Only their stale comments are corrected.\n- **`react-reconciler`, `shared/ReactFeatureFlags.js` and\n`scripts/rollup` are untouched**; `enableSchedulingProfiler` is still\nlive for www and native-fb.\n\n## Follow-ups (not in this stack)\n\nThree stale comments still name the removed package:\n`scripts/rollup/wrappers.js:532` and `ReactFiberLane.js:38,125`. Left\nalone to keep this stack purely DevTools-side.\n\n## Test plan\n\n`yarn linc`, `yarn flow dom-node`, and the DevTools suite all pass on\nthis commit in isolation (40/40 suites, 582 tests).\" class=\"Link--secondary\" href=\"/react/react/commit/7dfc7ccd12d0294debc69b9b9b4e9dd1fd42e08a\">[DevTools] Remove the dead Timeline profiler code (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"5050635657\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/37187\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/37187/hovercard\" href=\"https://github.com/react/react/pull/37187\">#37187</a><a data-pjax=\"true\" title=\"[DevTools] Remove the dead Timeline profiler code (#37187)\n\n## Summary\n\nWith the tab gone, everything that fed it is unreachable. This deletes\n`packages/react-devtools-timeline` (74 files) and the backend that\nproduced its data, `backend/profilingHooks.js`, along with\n`SidebarEventInfo`, the two timeline test suites, the `timelineData`\nsnapshot serializer, and the scheduling-profiler fixture.\n\nIt also unwires the plumbing that only existed to carry timeline data:\n`recordTimeline` across the reload-and-profile path (hook →\nsessionStorage → agent → renderer), `timelineData` on\n`ProfilingDataBackend` and the profile export, the `supportsTimeline`\nStore config, the `rootSupportsTimelineProfiling` capability, the\n`DevToolsProfilingHooks` type and the `ReactRenderer` members DevTools\nused to inject it, the 40 `--color-timeline-*` theme variables in both\nthemes plus the orphaned `--color-scroll-caret`, and `hook.js`'s\ninternal-module-range tracking with its `react-devtools-facade` stubs.\n\n`yarn.lock` is regenerated: 52 distinct package-versions and 68\nrequirement specs drop out, with no additions and no version changes to\nanything that remains.\n\n## Deliberate non-changes\n\n- **`PROFILER_EXPORT_VERSION` stays at 5.**\n`prepareProfilingDataFrontendFromExport` compares versions with `!==`,\nso a bump would reject every profile anyone has already saved.\n`timelineData` was an optional key, so dropping it is invisible in both\ndirections.\n- **Profiling flag bit `0b010` is retired, not reused**, and the\nconstant is replaced by a comment saying so. Shipped backends keep\nsetting it, so renumbering `PROFILING_FLAG_PERFORMANCE_TRACKS_SUPPORT`\ninto that slot would make a new frontend misread older backends as\ntracks-capable.\n- **The `displayName` properties on DevTools' cache thenables are\nkept.** They look timeline-only, but `ReactFiberThenable` reads\n`thenable.displayName` to name I/O in async debug info, which feeds the\nPerformance tracks. Only their stale comments are corrected.\n- **`react-reconciler`, `shared/ReactFeatureFlags.js` and\n`scripts/rollup` are untouched**; `enableSchedulingProfiler` is still\nlive for www and native-fb.\n\n## Follow-ups (not in this stack)\n\nThree stale comments still name the removed package:\n`scripts/rollup/wrappers.js:532` and `ReactFiberLane.js:38,125`. Left\nalone to keep this stack purely DevTools-side.\n\n## Test plan\n\n`yarn linc`, `yarn flow dom-node`, and the DevTools suite all pass on\nthis commit in isolation (40/40 suites, 582 tests).\" class=\"Link--secondary\" href=\"/react/react/commit/7dfc7ccd12d0294debc69b9b9b4e9dd1fd42e08a\">)</a>",
+        "sha": "7dfc7ccd12d0294debc69b9b9b4e9dd1fd42e08a"
+      },
+      "link": "https://github.com/react/react/blob/main/.eslintignore",
+      "name": ".eslintignore",
+      "path": ".eslintignore",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-10-14T16:31:25Z",
+        "committed_utc": 1791995485,
+        "link": "https://github.com/react/react/commit/0c9913ae87283f96e868a8f1c20a3389827632d0",
+        "message": "[Flight] Improve transport protocol ( #37846 )",
+        "message_html": "<a data-pjax=\"true\" title=\"[Flight] Improve transport protocol (#37846)\n\neps1lon/react-secured-mirror#78\neps1lon/react-secured-mirror#80\neps1lon/react-secured-mirror#89\n\n---------\n\nCo-authored-by: Hendrik Liebau &lt;mail@hendrik-liebau.de&gt;\nCo-authored-by: Claude Code (kimi-k3[1m]) &lt;noreply@anthropic.com&gt;\" class=\"Link--secondary\" href=\"/react/react/commit/0c9913ae87283f96e868a8f1c20a3389827632d0\">[Flight] Improve transport protocol (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"5850930721\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/37846\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/37846/hovercard\" href=\"https://github.com/react/react/pull/37846\">#37846</a><a data-pjax=\"true\" title=\"[Flight] Improve transport protocol (#37846)\n\neps1lon/react-secured-mirror#78\neps1lon/react-secured-mirror#80\neps1lon/react-secured-mirror#89\n\n---------\n\nCo-authored-by: Hendrik Liebau &lt;mail@hendrik-liebau.de&gt;\nCo-authored-by: Claude Code (kimi-k3[1m]) &lt;noreply@anthropic.com&gt;\" class=\"Link--secondary\" href=\"/react/react/commit/0c9913ae87283f96e868a8f1c20a3389827632d0\">)</a>",
+        "sha": "0c9913ae87283f96e868a8f1c20a3389827632d0"
+      },
+      "link": "https://github.com/react/react/blob/main/.eslintrc.js",
+      "name": ".eslintrc.js",
+      "path": ".eslintrc.js",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2024-07-18T21:42:45Z",
+        "committed_utc": 1721338965,
+        "link": "https://github.com/react/react/commit/d439f279ff0517417e062cae8ebb77a67fe21fa9",
+        "message": "Add run prettier commit to .git-blame-ignore-revs",
+        "message_html": "<a data-pjax=\"true\" title=\"Add run prettier commit to .git-blame-ignore-revs\n\nghstack-source-id: a10c3b3d6412873023747d6f253f8793fa689b60\nPull Request resolved: https://github.com/facebook/react/pull/30391\" class=\"Link--secondary\" href=\"/react/react/commit/d439f279ff0517417e062cae8ebb77a67fe21fa9\">Add run prettier commit to .git-blame-ignore-revs</a>",
+        "sha": "d439f279ff0517417e062cae8ebb77a67fe21fa9"
+      },
+      "link": "https://github.com/react/react/blob/main/.git-blame-ignore-revs",
+      "name": ".git-blame-ignore-revs",
+      "path": ".git-blame-ignore-revs",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2014-01-18T00:25:53Z",
+        "committed_utc": 1390004753,
+        "link": "https://github.com/react/react/commit/8abca77381fbd31ffc2ff2b4fa12020768b8fc07",
+        "message": ".gitattributes to ensure LF line endings when we should",
+        "message_html": "<a data-pjax=\"true\" title=\".gitattributes to ensure LF line endings when we should\" class=\"Link--secondary\" href=\"/react/react/commit/8abca77381fbd31ffc2ff2b4fa12020768b8fc07\">.gitattributes to ensure LF line endings when we should</a>",
+        "sha": "8abca77381fbd31ffc2ff2b4fa12020768b8fc07"
+      },
+      "link": "https://github.com/react/react/blob/main/.gitattributes",
+      "name": ".gitattributes",
+      "path": ".gitattributes",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-08-23T15:29:26Z",
+        "committed_utc": 1787498966,
+        "link": "https://github.com/react/react/commit/675a29c3e9869d0706dc5ed08779ae04186bd44f",
+        "message": "[ci] Rebuild sizebot on the GitHub Actions token ( #37322 )",
+        "message_html": "<a data-pjax=\"true\" title=\"[ci] Rebuild sizebot on the GitHub Actions token (#37322)\n\nThe build size comparison comment was posted by Danger, which\nauthenticated with a personal access token hardcoded in\n`scripts/tasks/danger.js`. That token has since been revoked, so sizebot\nhas been posting nothing at all (due to e.g.\nhttps://github.com/react/react/actions/runs/32181295467/job/95855395224?pr=37315).\nThis change rebuilds it on the short-lived `GITHUB_TOKEN` that Actions\nmints per run and a new workflow only responsible for rendering\nuntrusted JSON input as markdown in a PR comment.\n\nA straight token swap would not have worked. Fork pull requests did\nreceive sizebot comments, but only because the token was in checked-out\nsource: the sizebot job runs on the `pull_request` trigger, where a\nfork's `GITHUB_TOKEN` is read-only and cannot comment. The comment\ntherefore moves to a new `workflow_run` workflow,\n`runtime_sizebot_comment.yml`, which runs in this repository with a\nwritable token no matter where the pull request came from. It posts a\nplaceholder when a build is requested and rewrites it in place when the\nbuild completes, fails, is cancelled, or is held for maintainer\napproval.\n\nThe measurement stays on the unprivileged side of that boundary which\nare recorded as raw sizes into a `sizebot-results` artifact, and the new\nworkflow downloads only that JSON and renders it from a default-branch\ncheckout. The job holding `pull-requests: write` never unpacks a build\nproduced by a fork, which matters because the existing base-build\ndownload justifies using an unverified artifact on the grounds that the\njob has restricted permissions. Thresholds, the critical bundle list,\nand the comment template all live on the trusted side, and the renderer\nvalidates every field it reads out of the artifact so that a crafted\nbuild path cannot inject markdown. The pull request number is resolved\nfrom the API rather than from the artifact, since a number read from\nfork-controlled data would let any contributor post a bot comment on an\narbitrary pull request.\n\nResolving that number needs a branch lookup rather than any of the\nobvious approaches. `workflow_run.pull_requests` is empty for fork runs,\nand neither `commits/{sha}/pulls` nor the search API indexes fork pull\nrequest head commits, so the workflow looks the pull request up by\n`owner:ref` instead.\n\nA comment is only ever left alone in one situation: when it already\ndescribes the pull request's current head and the event being handled\nbelongs to an older commit. Everything else is written, and marked stale\nwhenever the report does not describe the current head. That single rule\ncovers both an old run finishing after a force push and a new build\nsuperseding a report already on display, and in the latter case the\nprevious numbers stay visible instead of being blanked back to a\nplaceholder.\n\nThe results file carries a `version` field. Its writer is whatever\n`compare-sizes.js` a pull request branch happens to carry, while its\nreader is on the default branch, so the two can mismatch and the\nrenderer needs to be able to say so instead of misrendering a table.\n\nPorting the table fixed a longstanding bug in `change()`. Testing\n`decimal &lt; 0.0001` reported every size decrease as unchanged, which is\nwhy `signDisplay: 'exceptZero'` never had a negative number to render: a\n709.04 kB to 708.68 kB drop printed as `=`. It now compares the\nmagnitude.\n\nCo-authored-by: Claude Code (kimi-k3[1m]) &lt;noreply@anthropic.com&gt;\" class=\"Link--secondary\" href=\"/react/react/commit/675a29c3e9869d0706dc5ed08779ae04186bd44f\">[ci] Rebuild sizebot on the GitHub Actions token (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"5191509271\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/37322\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/37322/hovercard\" href=\"https://github.com/react/react/pull/37322\">#37322</a><a data-pjax=\"true\" title=\"[ci] Rebuild sizebot on the GitHub Actions token (#37322)\n\nThe build size comparison comment was posted by Danger, which\nauthenticated with a personal access token hardcoded in\n`scripts/tasks/danger.js`. That token has since been revoked, so sizebot\nhas been posting nothing at all (due to e.g.\nhttps://github.com/react/react/actions/runs/32181295467/job/95855395224?pr=37315).\nThis change rebuilds it on the short-lived `GITHUB_TOKEN` that Actions\nmints per run and a new workflow only responsible for rendering\nuntrusted JSON input as markdown in a PR comment.\n\nA straight token swap would not have worked. Fork pull requests did\nreceive sizebot comments, but only because the token was in checked-out\nsource: the sizebot job runs on the `pull_request` trigger, where a\nfork's `GITHUB_TOKEN` is read-only and cannot comment. The comment\ntherefore moves to a new `workflow_run` workflow,\n`runtime_sizebot_comment.yml`, which runs in this repository with a\nwritable token no matter where the pull request came from. It posts a\nplaceholder when a build is requested and rewrites it in place when the\nbuild completes, fails, is cancelled, or is held for maintainer\napproval.\n\nThe measurement stays on the unprivileged side of that boundary which\nare recorded as raw sizes into a `sizebot-results` artifact, and the new\nworkflow downloads only that JSON and renders it from a default-branch\ncheckout. The job holding `pull-requests: write` never unpacks a build\nproduced by a fork, which matters because the existing base-build\ndownload justifies using an unverified artifact on the grounds that the\njob has restricted permissions. Thresholds, the critical bundle list,\nand the comment template all live on the trusted side, and the renderer\nvalidates every field it reads out of the artifact so that a crafted\nbuild path cannot inject markdown. The pull request number is resolved\nfrom the API rather than from the artifact, since a number read from\nfork-controlled data would let any contributor post a bot comment on an\narbitrary pull request.\n\nResolving that number needs a branch lookup rather than any of the\nobvious approaches. `workflow_run.pull_requests` is empty for fork runs,\nand neither `commits/{sha}/pulls` nor the search API indexes fork pull\nrequest head commits, so the workflow looks the pull request up by\n`owner:ref` instead.\n\nA comment is only ever left alone in one situation: when it already\ndescribes the pull request's current head and the event being handled\nbelongs to an older commit. Everything else is written, and marked stale\nwhenever the report does not describe the current head. That single rule\ncovers both an old run finishing after a force push and a new build\nsuperseding a report already on display, and in the latter case the\nprevious numbers stay visible instead of being blanked back to a\nplaceholder.\n\nThe results file carries a `version` field. Its writer is whatever\n`compare-sizes.js` a pull request branch happens to carry, while its\nreader is on the default branch, so the two can mismatch and the\nrenderer needs to be able to say so instead of misrendering a table.\n\nPorting the table fixed a longstanding bug in `change()`. Testing\n`decimal &lt; 0.0001` reported every size decrease as unchanged, which is\nwhy `signDisplay: 'exceptZero'` never had a negative number to render: a\n709.04 kB to 708.68 kB drop printed as `=`. It now compares the\nmagnitude.\n\nCo-authored-by: Claude Code (kimi-k3[1m]) &lt;noreply@anthropic.com&gt;\" class=\"Link--secondary\" href=\"/react/react/commit/675a29c3e9869d0706dc5ed08779ae04186bd44f\">)</a>",
+        "sha": "675a29c3e9869d0706dc5ed08779ae04186bd44f"
+      },
+      "link": "https://github.com/react/react/blob/main/.gitignore",
+      "name": ".gitignore",
+      "path": ".gitignore",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2020-09-12T17:05:52Z",
+        "committed_utc": 1599930352,
+        "link": "https://github.com/react/react/commit/ebb2253428315bfa3237df403082b0d2ec2f9c5c",
+        "message": "updates mailmap entries ( #19824 )",
+        "message_html": "<a data-pjax=\"true\" title=\"updates mailmap entries (#19824)\" class=\"Link--secondary\" href=\"/react/react/commit/ebb2253428315bfa3237df403082b0d2ec2f9c5c\">updates mailmap entries (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"700302031\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/19824\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/19824/hovercard\" href=\"https://github.com/react/react/pull/19824\">#19824</a><a data-pjax=\"true\" title=\"updates mailmap entries (#19824)\" class=\"Link--secondary\" href=\"/react/react/commit/ebb2253428315bfa3237df403082b0d2ec2f9c5c\">)</a>",
+        "sha": "ebb2253428315bfa3237df403082b0d2ec2f9c5c"
+      },
+      "link": "https://github.com/react/react/blob/main/.mailmap",
+      "name": ".mailmap",
+      "path": ".mailmap",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-11-05T14:53:24Z",
+        "committed_utc": 1793890404,
+        "link": "https://github.com/react/react/commit/ce01166db71f77c703f778d5aa2c6e8daa597f45",
+        "message": "[ci] run most CI in node 24 ( #38104 )",
+        "message_html": "<a data-pjax=\"true\" title=\"[ci] run most CI in node 24 (#38104)\n\nUpdate CI to node 24, node 26 is also stable already but requires more\ntest fixes.\n\nWe keep fizz/flight CI on node 20 to ensure support for older server\nenvironments.\" class=\"Link--secondary\" href=\"/react/react/commit/ce01166db71f77c703f778d5aa2c6e8daa597f45\">[ci] run most CI in node 24 (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6185937273\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/38104\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/38104/hovercard\" href=\"https://github.com/react/react/pull/38104\">#38104</a><a data-pjax=\"true\" title=\"[ci] run most CI in node 24 (#38104)\n\nUpdate CI to node 24, node 26 is also stable already but requires more\ntest fixes.\n\nWe keep fizz/flight CI on node 20 to ensure support for older server\nenvironments.\" class=\"Link--secondary\" href=\"/react/react/commit/ce01166db71f77c703f778d5aa2c6e8daa597f45\">)</a>",
+        "sha": "ce01166db71f77c703f778d5aa2c6e8daa597f45"
+      },
+      "link": "https://github.com/react/react/blob/main/.nvmrc",
+      "name": ".nvmrc",
+      "path": ".nvmrc",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-08-03T15:32:51Z",
+        "committed_utc": 1785771171,
+        "link": "https://github.com/react/react/commit/7dfc7ccd12d0294debc69b9b9b4e9dd1fd42e08a",
+        "message": "[DevTools] Remove the dead Timeline profiler code ( #37187 )",
+        "message_html": "<a data-pjax=\"true\" title=\"[DevTools] Remove the dead Timeline profiler code (#37187)\n\n## Summary\n\nWith the tab gone, everything that fed it is unreachable. This deletes\n`packages/react-devtools-timeline` (74 files) and the backend that\nproduced its data, `backend/profilingHooks.js`, along with\n`SidebarEventInfo`, the two timeline test suites, the `timelineData`\nsnapshot serializer, and the scheduling-profiler fixture.\n\nIt also unwires the plumbing that only existed to carry timeline data:\n`recordTimeline` across the reload-and-profile path (hook →\nsessionStorage → agent → renderer), `timelineData` on\n`ProfilingDataBackend` and the profile export, the `supportsTimeline`\nStore config, the `rootSupportsTimelineProfiling` capability, the\n`DevToolsProfilingHooks` type and the `ReactRenderer` members DevTools\nused to inject it, the 40 `--color-timeline-*` theme variables in both\nthemes plus the orphaned `--color-scroll-caret`, and `hook.js`'s\ninternal-module-range tracking with its `react-devtools-facade` stubs.\n\n`yarn.lock` is regenerated: 52 distinct package-versions and 68\nrequirement specs drop out, with no additions and no version changes to\nanything that remains.\n\n## Deliberate non-changes\n\n- **`PROFILER_EXPORT_VERSION` stays at 5.**\n`prepareProfilingDataFrontendFromExport` compares versions with `!==`,\nso a bump would reject every profile anyone has already saved.\n`timelineData` was an optional key, so dropping it is invisible in both\ndirections.\n- **Profiling flag bit `0b010` is retired, not reused**, and the\nconstant is replaced by a comment saying so. Shipped backends keep\nsetting it, so renumbering `PROFILING_FLAG_PERFORMANCE_TRACKS_SUPPORT`\ninto that slot would make a new frontend misread older backends as\ntracks-capable.\n- **The `displayName` properties on DevTools' cache thenables are\nkept.** They look timeline-only, but `ReactFiberThenable` reads\n`thenable.displayName` to name I/O in async debug info, which feeds the\nPerformance tracks. Only their stale comments are corrected.\n- **`react-reconciler`, `shared/ReactFeatureFlags.js` and\n`scripts/rollup` are untouched**; `enableSchedulingProfiler` is still\nlive for www and native-fb.\n\n## Follow-ups (not in this stack)\n\nThree stale comments still name the removed package:\n`scripts/rollup/wrappers.js:532` and `ReactFiberLane.js:38,125`. Left\nalone to keep this stack purely DevTools-side.\n\n## Test plan\n\n`yarn linc`, `yarn flow dom-node`, and the DevTools suite all pass on\nthis commit in isolation (40/40 suites, 582 tests).\" class=\"Link--secondary\" href=\"/react/react/commit/7dfc7ccd12d0294debc69b9b9b4e9dd1fd42e08a\">[DevTools] Remove the dead Timeline profiler code (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"5050635657\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/37187\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/37187/hovercard\" href=\"https://github.com/react/react/pull/37187\">#37187</a><a data-pjax=\"true\" title=\"[DevTools] Remove the dead Timeline profiler code (#37187)\n\n## Summary\n\nWith the tab gone, everything that fed it is unreachable. This deletes\n`packages/react-devtools-timeline` (74 files) and the backend that\nproduced its data, `backend/profilingHooks.js`, along with\n`SidebarEventInfo`, the two timeline test suites, the `timelineData`\nsnapshot serializer, and the scheduling-profiler fixture.\n\nIt also unwires the plumbing that only existed to carry timeline data:\n`recordTimeline` across the reload-and-profile path (hook →\nsessionStorage → agent → renderer), `timelineData` on\n`ProfilingDataBackend` and the profile export, the `supportsTimeline`\nStore config, the `rootSupportsTimelineProfiling` capability, the\n`DevToolsProfilingHooks` type and the `ReactRenderer` members DevTools\nused to inject it, the 40 `--color-timeline-*` theme variables in both\nthemes plus the orphaned `--color-scroll-caret`, and `hook.js`'s\ninternal-module-range tracking with its `react-devtools-facade` stubs.\n\n`yarn.lock` is regenerated: 52 distinct package-versions and 68\nrequirement specs drop out, with no additions and no version changes to\nanything that remains.\n\n## Deliberate non-changes\n\n- **`PROFILER_EXPORT_VERSION` stays at 5.**\n`prepareProfilingDataFrontendFromExport` compares versions with `!==`,\nso a bump would reject every profile anyone has already saved.\n`timelineData` was an optional key, so dropping it is invisible in both\ndirections.\n- **Profiling flag bit `0b010` is retired, not reused**, and the\nconstant is replaced by a comment saying so. Shipped backends keep\nsetting it, so renumbering `PROFILING_FLAG_PERFORMANCE_TRACKS_SUPPORT`\ninto that slot would make a new frontend misread older backends as\ntracks-capable.\n- **The `displayName` properties on DevTools' cache thenables are\nkept.** They look timeline-only, but `ReactFiberThenable` reads\n`thenable.displayName` to name I/O in async debug info, which feeds the\nPerformance tracks. Only their stale comments are corrected.\n- **`react-reconciler`, `shared/ReactFeatureFlags.js` and\n`scripts/rollup` are untouched**; `enableSchedulingProfiler` is still\nlive for www and native-fb.\n\n## Follow-ups (not in this stack)\n\nThree stale comments still name the removed package:\n`scripts/rollup/wrappers.js:532` and `ReactFiberLane.js:38,125`. Left\nalone to keep this stack purely DevTools-side.\n\n## Test plan\n\n`yarn linc`, `yarn flow dom-node`, and the DevTools suite all pass on\nthis commit in isolation (40/40 suites, 582 tests).\" class=\"Link--secondary\" href=\"/react/react/commit/7dfc7ccd12d0294debc69b9b9b4e9dd1fd42e08a\">)</a>",
+        "sha": "7dfc7ccd12d0294debc69b9b9b4e9dd1fd42e08a"
+      },
+      "link": "https://github.com/react/react/blob/main/.prettierignore",
+      "name": ".prettierignore",
+      "path": ".prettierignore",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-06-12T16:56:15Z",
+        "committed_utc": 1781283375,
+        "link": "https://github.com/react/react/commit/e730b5e65a154bd8fdba26c89288d7d9846b98ab",
+        "message": "[flow] Update files synced to react-native to use modern flow syntax ( #…",
+        "message_html": "<a data-pjax=\"true\" title=\"[flow] Update files synced to react-native to use modern flow syntax (#36759)\n\n## Summary\n\nThis diff bumps a few hermes-parser related dependencies so that it can\nconsume modern Flow syntax. In addition, it makes targeted changes to\ntwo files that will be synced to react-native so that we can enforce we\nonly use modern flow syntax in react-native.\n\n## How did you test this change?\n\nflow\" class=\"Link--secondary\" href=\"/react/react/commit/e730b5e65a154bd8fdba26c89288d7d9846b98ab\">[flow] Update files synced to react-native to use modern flow syntax (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"4644374415\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/36759\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/36759/hovercard\" href=\"https://github.com/react/react/pull/36759\">#…</a>",
+        "sha": "e730b5e65a154bd8fdba26c89288d7d9846b98ab"
+      },
+      "link": "https://github.com/react/react/blob/main/.prettierrc.js",
+      "name": ".prettierrc.js",
+      "path": ".prettierrc.js",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2019-07-12T02:01:02Z",
+        "committed_utc": 1562896862,
+        "link": "https://github.com/react/react/commit/29b45596354035754d598d8b23a8233f3d2414f0",
+        "message": ".watchmanconfig must be valid json ( #16118 )",
+        "message_html": "<a data-pjax=\"true\" title=\".watchmanconfig must be valid json (#16118)\n\nfaceworldproblems?\" class=\"Link--secondary\" href=\"/react/react/commit/29b45596354035754d598d8b23a8233f3d2414f0\">.watchmanconfig must be valid json (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"467182568\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/16118\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/16118/hovercard\" href=\"https://github.com/react/react/pull/16118\">#16118</a><a data-pjax=\"true\" title=\".watchmanconfig must be valid json (#16118)\n\nfaceworldproblems?\" class=\"Link--secondary\" href=\"/react/react/commit/29b45596354035754d598d8b23a8233f3d2414f0\">)</a>",
+        "sha": "29b45596354035754d598d8b23a8233f3d2414f0"
+      },
+      "link": "https://github.com/react/react/blob/main/.watchmanconfig",
+      "name": ".watchmanconfig",
+      "path": ".watchmanconfig",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-10-12T12:11:46Z",
+        "committed_utc": 1791807106,
+        "link": "https://github.com/react/react/commit/e8738f0c628b4c321c5ce8077390ba48a8208341",
+        "message": "Migrate all remaining facebook/react mentions ( #37778 )",
+        "message_html": "<a data-pjax=\"true\" title=\"Migrate all remaining `facebook/react` mentions (#37778)\n\nBest reviewed by commit.\n\nMostly motivated to fix local GH artifact attestations. For everything\nelse it just avoids a network hop.\" class=\"Link--secondary\" href=\"/react/react/commit/e8738f0c628b4c321c5ce8077390ba48a8208341\">Migrate all remaining</a> <code><a data-pjax=\"true\" title=\"Migrate all remaining `facebook/react` mentions (#37778)\n\nBest reviewed by commit.\n\nMostly motivated to fix local GH artifact attestations. For everything\nelse it just avoids a network hop.\" class=\"Link--secondary\" href=\"/react/react/commit/e8738f0c628b4c321c5ce8077390ba48a8208341\">facebook/react</a></code> <a data-pjax=\"true\" title=\"Migrate all remaining `facebook/react` mentions (#37778)\n\nBest reviewed by commit.\n\nMostly motivated to fix local GH artifact attestations. For everything\nelse it just avoids a network hop.\" class=\"Link--secondary\" href=\"/react/react/commit/e8738f0c628b4c321c5ce8077390ba48a8208341\">mentions (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"5748712659\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/37778\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/37778/hovercard\" href=\"https://github.com/react/react/pull/37778\">#37778</a><a data-pjax=\"true\" title=\"Migrate all remaining `facebook/react` mentions (#37778)\n\nBest reviewed by commit.\n\nMostly motivated to fix local GH artifact attestations. For everything\nelse it just avoids a network hop.\" class=\"Link--secondary\" href=\"/react/react/commit/e8738f0c628b4c321c5ce8077390ba48a8208341\">)</a>",
+        "sha": "e8738f0c628b4c321c5ce8077390ba48a8208341"
+      },
+      "link": "https://github.com/react/react/blob/main/CHANGELOG.md",
+      "name": "CHANGELOG.md",
+      "path": "CHANGELOG.md",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-06-09T21:53:06Z",
+        "committed_utc": 1781041986,
+        "link": "https://github.com/react/react/commit/03e775554a34e1508fcf0e82d13ea8d41ee271d7",
+        "message": "[compiler] Port React Compiler to Rust ( #36173 )",
+        "message_html": "<a data-pjax=\"true\" title=\"[compiler] Port React Compiler to Rust (#36173)\n\nThis is an experimental, work-in-progress port of React Compiler to\nRust. Key points:\n\n* Work-in-progress - we are sharing early, prior to testing internally\nat Meta, to get feedback from partners in parallel with continued\ndevelopment.\n* No builds available yet, you'll have to do some hacking if you want to\ntry this.\n* All fixtures pass, no known gaps but there may be lurking bugs.\n* The architecture was heavily guided by humans (me, @josephsavona) but\nmajority coded by AI. I was very hands-on in setting the architecture,\nthe testing and verification strategy, incremental migration approach,\netc. I also kept a close eye on the code and spent a decent amount of\ntime going back and forth to get code quality to a decent level.\n* The public API is basically &quot;Rust Babel AST&quot; + Scope Info in, Rust\nBabel AST out. We use a Rust representation of the Babel AST as our\n&quot;public API&quot;, as it were, and then each integration (Babel, OXC, SWC)\nconverts to/from their native representation. For now integrations must\nalso provide scope information - in the future React Compiler may\ncompute bindings and references itself from the AST.\n* Internally, the Rust version uses the same architecture as the\nTypeScript version. The compiler converts from the AST into our own\nintermediate representation (HIR, short for High-level Intermediate\nRepresentation) which uses a control-flow graph (CFG) and single-static\nassignment (SSA). We go through the same series of passes, with the same\noverall algorithms. It's very much a pass-by-pass port. The main\ndifferences are in the data representation - using arena-like structures\n(and indices into these arenas) to work within Rust's borrowing system.\n* Early performance numbers are derived from AI and i haven't spent much\ntime validating the benchmark setup, beyond the fact that the\noptimization opportunities it discovered made complete sense and the\nfixes were right. With that caveat, itt does appear that the Rust\nversion is quite fast already: 3x faster when operating as a Babel\nplugin. The serialization cost is quite high, but the actual\ntransformation logic is ~10x faster, so it's net faster. Native\nintegrations (oxc, swc) should be even faster.\n* There are 3 integrations right now: an alternative Babel plugin (which\nwill eventually get removed as we integrate into\nbabel-plugin-react-compiler), and examples of what OXC and SWC\nintegrations could look like (see react_compiler_oxc and\nreact_compiler_swc crates).\n\ncorrectness:\n* all 1725 fixtures pass in snap when comparing the temporary rust\nversion of the plugin with the main version. this compares generated\ncode output as well as errors.\n* all fixtures also pass a full comparison of the per-pass compiler\nintermediate representation — the intermediate state (including log\nevents and errors) are ~identical after every single pass (modulo some\nnormalization of ids)\n* The OXC and SWC example integrations seem to be working well, though i\nhaven't manually verified this to the same extent as i have the Babel\nintegration.\n\ndevelopment:\n* `yarn snap --rust` is the primary test suite, testing that we error or\ncompile as expected. It does not test the inner state of the compiler\nalong the way, though, making it less suitable for finding subtle logic\ngaps btw the TS and Rust versions. It's also Babel based, making it less\neasy to test OXC and SWC integrations.\n* `compiler/scripts/test-e2e.sh` is an e2e test of all 3 variants (babel\nwrapper around Rust, OXC/SWC integrations) against the TS\nimplementation. This does a partial comparison, focused on final output\ncode only (doesn't test error details etc). Useful for getting the swc\nand oxc integrations closer to parity.\n* `compiler/script/test-rust-port.sh` does detailed testing of the\ninternal compiler state after each pass, in addition to checking the\nfinal output code. This is the key script used to port the compiler,\nensuring not just that the output was the same but that each pass was\ncapturing all the same detail. This script can be pointed at *any*\ndirectory of JS files, which we expect to use for internal testing at\nMeta.\n\n\n## For Partners\n\nWe're excited to partner with teams to integrate the Rust version of\nReact Compiler into other tools, like OXC and SWC. If you're interested\nin working with us on this, the best place to start is by taking a look\nat the react_compiler_swc and react_compiler_oxc crates. These give you\nan idea of the API shape that we're thinking of.\n\nNote that the conversion from any AST into our HIR is complex, and we\ncan only maintain one version. Hence we've aligned on using a Babel-like\nAST as our public API. Another key point is that we don't yet implement\nour own scope analysis (since the TS version of the compiler relied on\nBabel's scope analysis), so for now we require that the scope data be\nserialized. It's a denormalized graph, and some metadata has to be\nstored to associate nodes with scopes. We're open to feedback about the\nAST and scope representation - we iterated a bit just to get things to\nwork, but it can be more optimal.\n\nKey changes that we are considering:\n* Currently the compiler returns `Option&lt;Program&gt;`, which is `Some` if\nanything changed. This requires replacing the entire program. We plan to\nchange this to return a series of patches to apply, in a form that is\nreasonably usable and efficient for all the integrations we care about\n(Babel, OXC, SWC, etc).\n* The Rust representation of the Babel AST is fine enough, but we could\nmake it more optimal by doing arena allocation. We also plan to change\nthe string representation to smol_str.\n* The scope representation, and association of data btw AST and scope,\nis very much a first pass approach that is good enough. We expect to\nimplement our own scope resolution, though, so we hopefully won't need\nto iterate on the scope representation and can just throw it away.\n\nIn terms of the shape of the integration, we anticipate that each\nintegration would have the following:\n\n* Implementor repo (OXC, SWC, etc): lightweight code transform and lint\npipeline integration that delegates to `crates/react_compiler_&lt;name&gt;`\nfrom our repo\n* Our repo: one crate per implementor, eg react_compiler_swc,\nreact_compiler_oxc, where most of the logic lives.\n\nThis setup lets us make changes to the integration layer easily within\nour repo. Feedback appreciated!\n\n---------\n\nCo-authored-by: Joe Savona &lt;joesavona@meta.com&gt;\nCo-authored-by: Mike Vitousek &lt;mvitousek@fb.com&gt;\nCo-authored-by: Mike Vitousek &lt;mvitousek@meta.com&gt;\nCo-authored-by: lauren &lt;poteto@users.noreply.github.com&gt;\nCo-authored-by: lauren &lt;lauren@anysphere.co&gt;\" class=\"Link--secondary\" href=\"/react/react/commit/03e775554a34e1508fcf0e82d13ea8d41ee271d7\">[compiler] Port React Compiler to Rust (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"4174043504\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/36173\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/36173/hovercard\" href=\"https://github.com/react/react/pull/36173\">#36173</a><a data-pjax=\"true\" title=\"[compiler] Port React Compiler to Rust (#36173)\n\nThis is an experimental, work-in-progress port of React Compiler to\nRust. Key points:\n\n* Work-in-progress - we are sharing early, prior to testing internally\nat Meta, to get feedback from partners in parallel with continued\ndevelopment.\n* No builds available yet, you'll have to do some hacking if you want to\ntry this.\n* All fixtures pass, no known gaps but there may be lurking bugs.\n* The architecture was heavily guided by humans (me, @josephsavona) but\nmajority coded by AI. I was very hands-on in setting the architecture,\nthe testing and verification strategy, incremental migration approach,\netc. I also kept a close eye on the code and spent a decent amount of\ntime going back and forth to get code quality to a decent level.\n* The public API is basically &quot;Rust Babel AST&quot; + Scope Info in, Rust\nBabel AST out. We use a Rust representation of the Babel AST as our\n&quot;public API&quot;, as it were, and then each integration (Babel, OXC, SWC)\nconverts to/from their native representation. For now integrations must\nalso provide scope information - in the future React Compiler may\ncompute bindings and references itself from the AST.\n* Internally, the Rust version uses the same architecture as the\nTypeScript version. The compiler converts from the AST into our own\nintermediate representation (HIR, short for High-level Intermediate\nRepresentation) which uses a control-flow graph (CFG) and single-static\nassignment (SSA). We go through the same series of passes, with the same\noverall algorithms. It's very much a pass-by-pass port. The main\ndifferences are in the data representation - using arena-like structures\n(and indices into these arenas) to work within Rust's borrowing system.\n* Early performance numbers are derived from AI and i haven't spent much\ntime validating the benchmark setup, beyond the fact that the\noptimization opportunities it discovered made complete sense and the\nfixes were right. With that caveat, itt does appear that the Rust\nversion is quite fast already: 3x faster when operating as a Babel\nplugin. The serialization cost is quite high, but the actual\ntransformation logic is ~10x faster, so it's net faster. Native\nintegrations (oxc, swc) should be even faster.\n* There are 3 integrations right now: an alternative Babel plugin (which\nwill eventually get removed as we integrate into\nbabel-plugin-react-compiler), and examples of what OXC and SWC\nintegrations could look like (see react_compiler_oxc and\nreact_compiler_swc crates).\n\ncorrectness:\n* all 1725 fixtures pass in snap when comparing the temporary rust\nversion of the plugin with the main version. this compares generated\ncode output as well as errors.\n* all fixtures also pass a full comparison of the per-pass compiler\nintermediate representation — the intermediate state (including log\nevents and errors) are ~identical after every single pass (modulo some\nnormalization of ids)\n* The OXC and SWC example integrations seem to be working well, though i\nhaven't manually verified this to the same extent as i have the Babel\nintegration.\n\ndevelopment:\n* `yarn snap --rust` is the primary test suite, testing that we error or\ncompile as expected. It does not test the inner state of the compiler\nalong the way, though, making it less suitable for finding subtle logic\ngaps btw the TS and Rust versions. It's also Babel based, making it less\neasy to test OXC and SWC integrations.\n* `compiler/scripts/test-e2e.sh` is an e2e test of all 3 variants (babel\nwrapper around Rust, OXC/SWC integrations) against the TS\nimplementation. This does a partial comparison, focused on final output\ncode only (doesn't test error details etc). Useful for getting the swc\nand oxc integrations closer to parity.\n* `compiler/script/test-rust-port.sh` does detailed testing of the\ninternal compiler state after each pass, in addition to checking the\nfinal output code. This is the key script used to port the compiler,\nensuring not just that the output was the same but that each pass was\ncapturing all the same detail. This script can be pointed at *any*\ndirectory of JS files, which we expect to use for internal testing at\nMeta.\n\n\n## For Partners\n\nWe're excited to partner with teams to integrate the Rust version of\nReact Compiler into other tools, like OXC and SWC. If you're interested\nin working with us on this, the best place to start is by taking a look\nat the react_compiler_swc and react_compiler_oxc crates. These give you\nan idea of the API shape that we're thinking of.\n\nNote that the conversion from any AST into our HIR is complex, and we\ncan only maintain one version. Hence we've aligned on using a Babel-like\nAST as our public API. Another key point is that we don't yet implement\nour own scope analysis (since the TS version of the compiler relied on\nBabel's scope analysis), so for now we require that the scope data be\nserialized. It's a denormalized graph, and some metadata has to be\nstored to associate nodes with scopes. We're open to feedback about the\nAST and scope representation - we iterated a bit just to get things to\nwork, but it can be more optimal.\n\nKey changes that we are considering:\n* Currently the compiler returns `Option&lt;Program&gt;`, which is `Some` if\nanything changed. This requires replacing the entire program. We plan to\nchange this to return a series of patches to apply, in a form that is\nreasonably usable and efficient for all the integrations we care about\n(Babel, OXC, SWC, etc).\n* The Rust representation of the Babel AST is fine enough, but we could\nmake it more optimal by doing arena allocation. We also plan to change\nthe string representation to smol_str.\n* The scope representation, and association of data btw AST and scope,\nis very much a first pass approach that is good enough. We expect to\nimplement our own scope resolution, though, so we hopefully won't need\nto iterate on the scope representation and can just throw it away.\n\nIn terms of the shape of the integration, we anticipate that each\nintegration would have the following:\n\n* Implementor repo (OXC, SWC, etc): lightweight code transform and lint\npipeline integration that delegates to `crates/react_compiler_&lt;name&gt;`\nfrom our repo\n* Our repo: one crate per implementor, eg react_compiler_swc,\nreact_compiler_oxc, where most of the logic lives.\n\nThis setup lets us make changes to the integration layer easily within\nour repo. Feedback appreciated!\n\n---------\n\nCo-authored-by: Joe Savona &lt;joesavona@meta.com&gt;\nCo-authored-by: Mike Vitousek &lt;mvitousek@fb.com&gt;\nCo-authored-by: Mike Vitousek &lt;mvitousek@meta.com&gt;\nCo-authored-by: lauren &lt;poteto@users.noreply.github.com&gt;\nCo-authored-by: lauren &lt;lauren@anysphere.co&gt;\" class=\"Link--secondary\" href=\"/react/react/commit/03e775554a34e1508fcf0e82d13ea8d41ee271d7\">)</a>",
+        "sha": "03e775554a34e1508fcf0e82d13ea8d41ee271d7"
+      },
+      "link": "https://github.com/react/react/blob/main/CLAUDE.md",
+      "name": "CLAUDE.md",
+      "path": "CLAUDE.md",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2022-08-10T19:14:31Z",
+        "committed_utc": 1660158871,
+        "link": "https://github.com/react/react/commit/7a227276e653b481b73ed9e9178244b53d61f730",
+        "message": "revert last grammatical edit ( #25067 )",
+        "message_html": "<a data-pjax=\"true\" title=\"revert last grammatical edit (#25067)\n\non line 29, #24798 edited (others') to (other's); however, the subject here is plural (e.g. &quot;others in the community&quot;), thus (others') is grammatically correct\" class=\"Link--secondary\" href=\"/react/react/commit/7a227276e653b481b73ed9e9178244b53d61f730\">revert last grammatical edit (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"1332392646\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/25067\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/25067/hovercard\" href=\"https://github.com/react/react/pull/25067\">#25067</a><a data-pjax=\"true\" title=\"revert last grammatical edit (#25067)\n\non line 29, #24798 edited (others') to (other's); however, the subject here is plural (e.g. &quot;others in the community&quot;), thus (others') is grammatically correct\" class=\"Link--secondary\" href=\"/react/react/commit/7a227276e653b481b73ed9e9178244b53d61f730\">)</a>",
+        "sha": "7a227276e653b481b73ed9e9178244b53d61f730"
+      },
+      "link": "https://github.com/react/react/blob/main/CODE_OF_CONDUCT.md",
+      "name": "CODE_OF_CONDUCT.md",
+      "path": "CODE_OF_CONDUCT.md",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2022-10-03T14:29:57Z",
+        "committed_utc": 1664807397,
+        "link": "https://github.com/react/react/commit/2d80a0cd690bb5650b6c8a6c079a87b5dc42bd15",
+        "message": "Fix: Updated link in CONTRIBUTING ( #25381 )",
+        "message_html": "<a data-pjax=\"true\" title=\"Fix: Updated link in CONTRIBUTING (#25381)\" class=\"Link--secondary\" href=\"/react/react/commit/2d80a0cd690bb5650b6c8a6c079a87b5dc42bd15\">Fix: Updated link in CONTRIBUTING (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"1393660720\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/25381\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/25381/hovercard\" href=\"https://github.com/react/react/pull/25381\">#25381</a><a data-pjax=\"true\" title=\"Fix: Updated link in CONTRIBUTING (#25381)\" class=\"Link--secondary\" href=\"/react/react/commit/2d80a0cd690bb5650b6c8a6c079a87b5dc42bd15\">)</a>",
+        "sha": "2d80a0cd690bb5650b6c8a6c079a87b5dc42bd15"
+      },
+      "link": "https://github.com/react/react/blob/main/CONTRIBUTING.md",
+      "name": "CONTRIBUTING.md",
+      "path": "CONTRIBUTING.md",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2022-10-18T15:19:24Z",
+        "committed_utc": 1666106364,
+        "link": "https://github.com/react/react/commit/9cdf8a99edcfd94d7420835ea663edca04237527",
+        "message": "[Codemod] Update copyright header to Meta ( #25315 )",
+        "message_html": "<a data-pjax=\"true\" title=\"[Codemod] Update copyright header to Meta (#25315)\n\n* Facebook -&gt; Meta in copyright\r\n\r\nrg --files | xargs sed -i 's#Copyright (c) Facebook, Inc. and its affiliates.#Copyright (c) Meta Platforms, Inc. and affiliates.#g'\r\n\r\n* Manual tweaks\" class=\"Link--secondary\" href=\"/react/react/commit/9cdf8a99edcfd94d7420835ea663edca04237527\">[Codemod] Update copyright header to Meta (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"1382807260\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/25315\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/25315/hovercard\" href=\"https://github.com/react/react/pull/25315\">#25315</a><a data-pjax=\"true\" title=\"[Codemod] Update copyright header to Meta (#25315)\n\n* Facebook -&gt; Meta in copyright\r\n\r\nrg --files | xargs sed -i 's#Copyright (c) Facebook, Inc. and its affiliates.#Copyright (c) Meta Platforms, Inc. and affiliates.#g'\r\n\r\n* Manual tweaks\" class=\"Link--secondary\" href=\"/react/react/commit/9cdf8a99edcfd94d7420835ea663edca04237527\">)</a>",
+        "sha": "9cdf8a99edcfd94d7420835ea663edca04237527"
+      },
+      "link": "https://github.com/react/react/blob/main/LICENSE",
+      "name": "LICENSE",
+      "path": "LICENSE",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-09-03T13:05:51Z",
+        "committed_utc": 1788440751,
+        "link": "https://github.com/react/react/commit/18df76f617f9c8624585b8efde769d59e13308b2",
+        "message": "Update MAINTAINERS file ( #37515 )",
+        "message_html": "<a data-pjax=\"true\" title=\"Update MAINTAINERS file (#37515)\n\nAdd myself to maintainers\" class=\"Link--secondary\" href=\"/react/react/commit/18df76f617f9c8624585b8efde769d59e13308b2\">Update MAINTAINERS file (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"5336286742\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/37515\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/37515/hovercard\" href=\"https://github.com/react/react/pull/37515\">#37515</a><a data-pjax=\"true\" title=\"Update MAINTAINERS file (#37515)\n\nAdd myself to maintainers\" class=\"Link--secondary\" href=\"/react/react/commit/18df76f617f9c8624585b8efde769d59e13308b2\">)</a>",
+        "sha": "18df76f617f9c8624585b8efde769d59e13308b2"
+      },
+      "link": "https://github.com/react/react/blob/main/MAINTAINERS",
+      "name": "MAINTAINERS",
+      "path": "MAINTAINERS",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-10-12T12:11:46Z",
+        "committed_utc": 1791807106,
+        "link": "https://github.com/react/react/commit/e8738f0c628b4c321c5ce8077390ba48a8208341",
+        "message": "Migrate all remaining facebook/react mentions ( #37778 )",
+        "message_html": "<a data-pjax=\"true\" title=\"Migrate all remaining `facebook/react` mentions (#37778)\n\nBest reviewed by commit.\n\nMostly motivated to fix local GH artifact attestations. For everything\nelse it just avoids a network hop.\" class=\"Link--secondary\" href=\"/react/react/commit/e8738f0c628b4c321c5ce8077390ba48a8208341\">Migrate all remaining</a> <code><a data-pjax=\"true\" title=\"Migrate all remaining `facebook/react` mentions (#37778)\n\nBest reviewed by commit.\n\nMostly motivated to fix local GH artifact attestations. For everything\nelse it just avoids a network hop.\" class=\"Link--secondary\" href=\"/react/react/commit/e8738f0c628b4c321c5ce8077390ba48a8208341\">facebook/react</a></code> <a data-pjax=\"true\" title=\"Migrate all remaining `facebook/react` mentions (#37778)\n\nBest reviewed by commit.\n\nMostly motivated to fix local GH artifact attestations. For everything\nelse it just avoids a network hop.\" class=\"Link--secondary\" href=\"/react/react/commit/e8738f0c628b4c321c5ce8077390ba48a8208341\">mentions (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"5748712659\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/37778\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/37778/hovercard\" href=\"https://github.com/react/react/pull/37778\">#37778</a><a data-pjax=\"true\" title=\"Migrate all remaining `facebook/react` mentions (#37778)\n\nBest reviewed by commit.\n\nMostly motivated to fix local GH artifact attestations. For everything\nelse it just avoids a network hop.\" class=\"Link--secondary\" href=\"/react/react/commit/e8738f0c628b4c321c5ce8077390ba48a8208341\">)</a>",
+        "sha": "e8738f0c628b4c321c5ce8077390ba48a8208341"
+      },
+      "link": "https://github.com/react/react/blob/main/README.md",
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-04-17T16:43:35Z",
+        "committed_utc": 1776444215,
+        "link": "https://github.com/react/react/commit/d1727fbf987392749b374f3afe62227d2c70fc41",
+        "message": "[eprh] Update changelog for 7.1.1 ( #36308 )",
+        "message_html": "<a data-pjax=\"true\" title=\"[eprh] Update changelog for 7.1.1 (#36308)\" class=\"Link--secondary\" href=\"/react/react/commit/d1727fbf987392749b374f3afe62227d2c70fc41\">[eprh] Update changelog for 7.1.1 (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"4283979276\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/36308\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/36308/hovercard\" href=\"https://github.com/react/react/pull/36308\">#36308</a><a data-pjax=\"true\" title=\"[eprh] Update changelog for 7.1.1 (#36308)\" class=\"Link--secondary\" href=\"/react/react/commit/d1727fbf987392749b374f3afe62227d2c70fc41\">)</a>",
+        "sha": "d1727fbf987392749b374f3afe62227d2c70fc41"
+      },
+      "link": "https://github.com/react/react/blob/main/ReactVersions.js",
+      "name": "ReactVersions.js",
+      "path": "ReactVersions.js",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2020-01-09T22:07:41Z",
+        "committed_utc": 1578607661,
+        "link": "https://github.com/react/react/commit/1b6e269751c28030429503a60590114e252fc86c",
+        "message": "Create SECURITY.md ( #15784 )",
+        "message_html": "<a data-pjax=\"true\" title=\"Create SECURITY.md (#15784)\n\nAdds SECURITY.md as mentioned in #15722.\" class=\"Link--secondary\" href=\"/react/react/commit/1b6e269751c28030429503a60590114e252fc86c\">Create SECURITY.md (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"450538141\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/15784\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/15784/hovercard\" href=\"https://github.com/react/react/pull/15784\">#15784</a><a data-pjax=\"true\" title=\"Create SECURITY.md (#15784)\n\nAdds SECURITY.md as mentioned in #15722.\" class=\"Link--secondary\" href=\"/react/react/commit/1b6e269751c28030429503a60590114e252fc86c\">)</a>",
+        "sha": "1b6e269751c28030429503a60590114e252fc86c"
+      },
+      "link": "https://github.com/react/react/blob/main/SECURITY.md",
+      "name": "SECURITY.md",
+      "path": "SECURITY.md",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2025-03-13T01:43:06Z",
+        "committed_utc": 1741830186,
+        "link": "https://github.com/react/react/commit/5ccfcd17ffa0adf9e7f5ba7fbf48e6bf6a4eb67e",
+        "message": "feat(eslint-plugin-react-hooks): merge rule from eslint-plugin-react-…",
+        "message_html": "<a data-pjax=\"true\" title=\"feat(eslint-plugin-react-hooks): merge rule from eslint-plugin-react-compiler into `react-hooks` plugin (#32416)\n\nThis change merges the `react-compiler` rule from\n`eslint-plugin-react-compiler` into the `eslint-plugin-react-hooks`\nplugin. In order to do the move in a way that keeps commit history with\nthe moved files, but also no remove them from their origin until a\nfuture cleanup change can be done, I did the `git mv` first, and then\nrecreated the files that were moved in their original places, as a\nseparate commit. Unfortunately GH shows the moved files as new instead\nof the ones that are truly new. But in the IDE and `git blame`, commit\nhistory is intact with the moved files.\n\nSince this change adds new dependencies, and one of those dependencies\nhas a higher `engines` declaration for `node` than what the plugin\ncurrently has, this is technically a breaking change and will have to go\nout as part of a major release.\n\n### Related Changes\n- https://github.com/facebook/react/pull/32458\n\n---------\n\nCo-authored-by: Lauren Tan &lt;poteto@users.noreply.github.com&gt;\" class=\"Link--secondary\" href=\"/react/react/commit/5ccfcd17ffa0adf9e7f5ba7fbf48e6bf6a4eb67e\">feat(eslint-plugin-react-hooks): merge rule from eslint-plugin-react-…</a>",
+        "sha": "5ccfcd17ffa0adf9e7f5ba7fbf48e6bf6a4eb67e"
+      },
+      "link": "https://github.com/react/react/blob/main/babel.config-react-compiler.js",
+      "name": "babel.config-react-compiler.js",
+      "path": "babel.config-react-compiler.js",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2025-08-21T21:53:34Z",
+        "committed_utc": 1755813214,
+        "link": "https://github.com/react/react/commit/7d29ecbeb24327fdcd889fe184311bbeb0f04c30",
+        "message": "[compiler] Aggregate error reporting, separate eslint rules ( #34176 )",
+        "message_html": "<a data-pjax=\"true\" title=\"[compiler] Aggregate error reporting, separate eslint rules (#34176)\n\nNOTE: this is a merged version of @mofeiZ's original PR along with my\nedits per offline discussion. The description is updated to reflect the\nlatest approach.\n\nThe key problem we're trying to solve with this PR is to allow\ndevelopers more control over the compiler's various validations. The\nidea is to have a number of rules targeting a specific category of\nissues, such as enforcing immutability of props/state/etc or disallowing\naccess to refs during render. We don't want to have to run the compiler\nagain for every single rule, though, so @mofeiZ added an LRU cache that\ncaches the full compilation output of N most recent files. The first\nrule to run on a given file will cause it to get cached, and then\nsubsequent rules can pull from the cache, with each rule filtering down\nto its specific category of errors.\n\nFor the categories, I went through and assigned a category roughly 1:1\nto existing validations, and then used my judgement on some places that\nfelt distinct enough to warrant a separate error. Every error in the\ncompiler now has to supply both a severity (for legacy reasons) and a\ncategory (for ESLint). Each category corresponds 1:1 to a ESLint rule\ndefinition, so that the set of rules is automatically populated based on\nthe defined categories.\n\nCategories include a flag for whether they should be in the recommended\nset or not.\n\nNote that as with the original version of this PR, only\neslint-plugin-react-compiler is changed. We still have to update the\nmain lint rule.\n\n## Test Plan\n\n* Created a sample project using ESLint v9 and verified that the plugin\ncan be configured correctly and detects errors\n* Edited `fixtures/eslint-v9` and introduced errors, verified that the w\nlatest config changes in that fixture it correctly detects the errors\n* In the sample project, confirmed that the LRU caching is correctly\ncaching compiler output, ie compiling files just once.\n\nCo-authored-by: Mofei Zhang &lt;feifei0@meta.com&gt;\" class=\"Link--secondary\" href=\"/react/react/commit/7d29ecbeb24327fdcd889fe184311bbeb0f04c30\">[compiler] Aggregate error reporting, separate eslint rules (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"3312068719\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/34176\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/34176/hovercard\" href=\"https://github.com/react/react/pull/34176\">#34176</a><a data-pjax=\"true\" title=\"[compiler] Aggregate error reporting, separate eslint rules (#34176)\n\nNOTE: this is a merged version of @mofeiZ's original PR along with my\nedits per offline discussion. The description is updated to reflect the\nlatest approach.\n\nThe key problem we're trying to solve with this PR is to allow\ndevelopers more control over the compiler's various validations. The\nidea is to have a number of rules targeting a specific category of\nissues, such as enforcing immutability of props/state/etc or disallowing\naccess to refs during render. We don't want to have to run the compiler\nagain for every single rule, though, so @mofeiZ added an LRU cache that\ncaches the full compilation output of N most recent files. The first\nrule to run on a given file will cause it to get cached, and then\nsubsequent rules can pull from the cache, with each rule filtering down\nto its specific category of errors.\n\nFor the categories, I went through and assigned a category roughly 1:1\nto existing validations, and then used my judgement on some places that\nfelt distinct enough to warrant a separate error. Every error in the\ncompiler now has to supply both a severity (for legacy reasons) and a\ncategory (for ESLint). Each category corresponds 1:1 to a ESLint rule\ndefinition, so that the set of rules is automatically populated based on\nthe defined categories.\n\nCategories include a flag for whether they should be in the recommended\nset or not.\n\nNote that as with the original version of this PR, only\neslint-plugin-react-compiler is changed. We still have to update the\nmain lint rule.\n\n## Test Plan\n\n* Created a sample project using ESLint v9 and verified that the plugin\ncan be configured correctly and detects errors\n* Edited `fixtures/eslint-v9` and introduced errors, verified that the w\nlatest config changes in that fixture it correctly detects the errors\n* In the sample project, confirmed that the LRU caching is correctly\ncaching compiler output, ie compiling files just once.\n\nCo-authored-by: Mofei Zhang &lt;feifei0@meta.com&gt;\" class=\"Link--secondary\" href=\"/react/react/commit/7d29ecbeb24327fdcd889fe184311bbeb0f04c30\">)</a>",
+        "sha": "7d29ecbeb24327fdcd889fe184311bbeb0f04c30"
+      },
+      "link": "https://github.com/react/react/blob/main/babel.config-ts.js",
+      "name": "babel.config-ts.js",
+      "path": "babel.config-ts.js",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-05-26T19:48:53Z",
+        "committed_utc": 1779824933,
+        "link": "https://github.com/react/react/commit/cafd63bcf755ed163cfe07f3c685311233da5a9f",
+        "message": "Stop transpiling computed property names ( #36542 )",
+        "message_html": "<a data-pjax=\"true\" title=\"Stop transpiling computed property names (#36542)\" class=\"Link--secondary\" href=\"/react/react/commit/cafd63bcf755ed163cfe07f3c685311233da5a9f\">Stop transpiling computed property names (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"4524075129\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/36542\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/36542/hovercard\" href=\"https://github.com/react/react/pull/36542\">#36542</a><a data-pjax=\"true\" title=\"Stop transpiling computed property names (#36542)\" class=\"Link--secondary\" href=\"/react/react/commit/cafd63bcf755ed163cfe07f3c685311233da5a9f\">)</a>",
+        "sha": "cafd63bcf755ed163cfe07f3c685311233da5a9f"
+      },
+      "link": "https://github.com/react/react/blob/main/babel.config.js",
+      "name": "babel.config.js",
+      "path": "babel.config.js",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2025-08-22T16:10:13Z",
+        "committed_utc": 1755879013,
+        "link": "https://github.com/react/react/commit/6de32a5a07958d7fc2f8d0785f5873d2da73b9fa",
+        "message": "Update Flow to 0.263 ( #34269 )",
+        "message_html": "<a data-pjax=\"true\" title=\"Update Flow to 0.263 (#34269)\n\nThis update was a bit more involved.\n\n- `React$Component` was removed, I replaced it with Flow component\ntypes.\n- Flow removed shipping the standard library. This adds the environment\nlibraries back from `flow-typed` which seemed to have changed slightly\n(probably got more precise and less `any`s). Suppresses some new type\nerrors.\" class=\"Link--secondary\" href=\"/react/react/commit/6de32a5a07958d7fc2f8d0785f5873d2da73b9fa\">Update Flow to 0.263 (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"3345904438\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/34269\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/34269/hovercard\" href=\"https://github.com/react/react/pull/34269\">#34269</a><a data-pjax=\"true\" title=\"Update Flow to 0.263 (#34269)\n\nThis update was a bit more involved.\n\n- `React$Component` was removed, I replaced it with Flow component\ntypes.\n- Flow removed shipping the standard library. This adds the environment\nlibraries back from `flow-typed` which seemed to have changed slightly\n(probably got more precise and less `any`s). Suppresses some new type\nerrors.\" class=\"Link--secondary\" href=\"/react/react/commit/6de32a5a07958d7fc2f8d0785f5873d2da73b9fa\">)</a>",
+        "sha": "6de32a5a07958d7fc2f8d0785f5873d2da73b9fa"
+      },
+      "link": "https://github.com/react/react/blob/main/flow-typed.config.json",
+      "name": "flow-typed.config.json",
+      "path": "flow-typed.config.json",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-11-12T13:18:31Z",
+        "committed_utc": 1794489511,
+        "link": "https://github.com/react/react/commit/2e905a1150740791194755018ab8c08ed48c689a",
+        "message": "[DevTools] Override node-fetch for the legacy isomorphic-fetch depend…",
+        "message_html": "<a data-pjax=\"true\" title=\"[DevTools] Override node-fetch for the legacy isomorphic-fetch dependency (#38221)\n\n## Summary\n\nnode-fetch &lt; 2.6.7 is affected by GHSA-r683-j2x4-v87g. node-fetch@1 has\nno patched release. It reaches the DevTools tree only through\nisomorphic-fetch@2 under old fbjs releases:\n- react-devtools-shared&#39;s react-15 / react-dom-15 test dependencies (the\ntests load their self-contained UMD builds and never require fbjs/fetch)\n- react-devtools-shell&#39;s react-native-web build (bundled for the\nbrowser, where isomorphic-fetch uses whatwg-fetch)\n\nA root resolution scoped to isomorphic-fetch&#39;s node-fetch moves it to\n2.x, which keeps the CommonJS `require(&#39;node-fetch&#39;)` shape\nisomorphic-fetch uses.\n\n\nPart of a stack of DevTools dependency security upgrades. Each PR\nchanges one dependency and its own lockfile entries.\n\n## How did you test this change?\n\nThe legacy React 15 DevTools suites (`yarn test --build\n--project=devtools legacy`: 3 suites, 38 tests) pass.\n\nChecks run on the whole stack:\n- Every branch: `yarn install --frozen-lockfile` is consistent with the\nlockfile, and every package in the root lockfile accepts both Node\nversions CI uses: 20.19.0 and 24.22.1. yarn v1 enforces `engines`, and\nthe Fizz/Flight jobs still install on Node 20. Newly resolved versions\nare at least 3 days old.\n- Every branch, in a checkout with no `node_modules` above it: every\nbare `import`/`require` in the DevTools packages and `scripts/devtools`\nstill resolves. (A `.claude/worktrees` checkout would silently fall back\nto the main checkout&#39;s `node_modules`.)\n- Top of the stack, in that isolated checkout:\n- A fresh `yarn install --frozen-lockfile` passes on Node 20.19.0 and\n24.22.1.\n  - `yarn flow dom-browser` reports no errors.\n- `yarn test`, `yarn test --release-channel=www-modern` and `yarn test\n--build --project=devtools` (Node 24.22.1) show only failures that also\nhappen on main in the same checkout:\n- `ReactDOMFizzServer` html escaping and\n`ReactDOMServerPartialHydration` [GATED] LegacyHidden trip the\nescapeHtml loop guard when the checkout path is long.\n    - `ReactFlightDOMEdge` &quot;large sync components&quot; times out.\n    - `inspectedElement` &quot;nested renderers (createRoot)&quot; fails.\n  - All 5 DevTools package builds pass.\n- Not run locally: the inline/shell Playwright e2e and cdt-mcp e2e\nsuites (CI runs both), and a manual launch of the standalone Electron\napp.\" class=\"Link--secondary\" href=\"/react/react/commit/2e905a1150740791194755018ab8c08ed48c689a\">[DevTools] Override node-fetch for the legacy isomorphic-fetch depend…</a>",
+        "sha": "2e905a1150740791194755018ab8c08ed48c689a"
+      },
+      "link": "https://github.com/react/react/blob/main/package.json",
+      "name": "package.json",
+      "path": "package.json",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2024-06-13T15:23:42Z",
+        "committed_utc": 1718292222,
+        "link": "https://github.com/react/react/commit/dfd30974aba0d7740e084f70a8af1cd4c54bb273",
+        "message": "created a vscode workspace file for the repo ( #29830 )",
+        "message_html": "<a data-pjax=\"true\" title=\"created a vscode workspace file for the repo (#29830)\n\n### Summary\r\n\r\nSimilarly to what has been done on the `react-native` repo in\r\nhttps://github.com/facebook/react-native/pull/43851, this PR adds a\r\n`react.code-workspace` workspace file when using VSCode.\r\n\r\nThis disables the built-in TypeScript Language Service for `.js`, `.ts`,\r\nand `.json` files, recommends extensions, enables `formatOnSave`,\r\nexcludes certain files in search, and configures Flow language support.\r\n\r\n### Motivation\r\n\r\nThis is a DevX benefit for **React contributors** using open source VS\r\nCode. Without this, it takes quite a long time to set up the environment\r\nin vscode to work well.\r\n\r\nFor me the following two points took around an hour each to figure out,\r\nbut for others it may take even more (screenshots can be found below):\r\n* Search with &quot;files to include&quot; was searching in ignored files\r\n(compiled/generated)\r\n* Configure language validation and prettier both in &quot;packages&quot; that use\r\nflow and in the &quot;compiler&quot; folder that uses typescript.\r\n\r\n### Recommended extensions\r\n\r\nNOTE: The recommended extensions list is currently minimal — happy to\r\nextend this now or in future, but let's aim to keep these conservative\r\nat the moment.\r\n\r\n* Flow — language support\r\n* EditorConfig — formatting based on `.editorconfig`, all file types\r\n* Prettier — formatting for JS* files\r\n* ESLint — linter for JS* files\r\n\r\n### Why `react.code-workspace`?\r\n\r\n`.code-workspace` files have slight extra behaviours over a `.vscode/`\r\ndirectory:\r\n\r\n* Allows user to opt-in or skip.\r\n* Allows double-click launching from file managers.\r\n* Allows base folder (and any subfolders in future) to be opened with\r\nlocal file tree scope (useful in fbsource!)\r\n* (Minor point) Single config file over multiple files.\r\nhttps://code.visualstudio.com/docs/editor/workspaces\r\n\r\n### Test plan\r\nAgainst a new un-configured copy of Visual Studio Code Insiders.\r\n\r\n**Without workspace config**\r\n\r\n❌ .js files raise errors by default (built-in TypeScript language\r\nservice)\r\n❌ When using the Flow VS Code extension, the wrong version (global) of\r\nFlow is used.\r\n&lt;img width=&quot;978&quot; alt=&quot;Screenshot 2024-06-10 at 16 03 59&quot;\r\nsrc=&quot;https://github.com/facebook/react/assets/5188459/17e19ba4-bac2-48ea-9b35-6b4b6242bcc1&quot;&gt;\r\n\r\n❌ Searching in excluded files when the &quot;include&quot; field is specified\r\n&lt;img width=&quot;502&quot; alt=&quot;Screenshot 2024-06-10 at 15 41 24&quot;\r\nsrc=&quot;https://github.com/facebook/react/assets/5188459/00248755-7905-41bc-b303-498ddba82108&quot;&gt;\r\n\r\n**With workspace config**\r\n\r\n✅ Built-in TypeScript Language Service is disabled for .js files, but\r\nstill enabled for .ts[x] files\r\n![Screen Recording 2024-06-13 at 12 21\r\n24](https://github.com/facebook/react/assets/5188459/6048218c-f316-44cd-8771-d2d0e848991d)\r\n\r\n✅ Flow language support is configured correctly against flow version in\r\npackage.json\r\n&lt;img width=&quot;993&quot; alt=&quot;Screenshot 2024-06-10 at 16 03 44&quot;\r\nsrc=&quot;https://github.com/facebook/react/assets/5188459/b54e143c-a013-4e73-8995-3af7b5a03e36&quot;&gt;\r\n\r\n✅ Does not search in excluded files when the &quot;include&quot; field is\r\nspecified\r\n&lt;img width=&quot;555&quot; alt=&quot;Screenshot 2024-06-10 at 15 39 18&quot;\r\nsrc=&quot;https://github.com/facebook/react/assets/5188459/dd3e5344-84fb-4b5d-8689-4c8bd28168e0&quot;&gt;\r\n\r\n✅ Workspace config is suggested when folder is opened in VS Code\r\n\r\n![image](https://github.com/facebook/react/assets/5188459/7434261f-1057-4954-9885-b057a10684ad)\r\n\r\n✅ Dialog is shown on workspace launch with recommended VS Code\r\nextensions\r\n&lt;img width=&quot;580&quot; alt=&quot;Screenshot 2024-06-10 at 15 40 52&quot;\r\nsrc=&quot;https://github.com/facebook/react/assets/5188459/c6406fb6-92a0-47f1-8497-4ffe899bb6a9&quot;&gt;\" class=\"Link--secondary\" href=\"/react/react/commit/dfd30974aba0d7740e084f70a8af1cd4c54bb273\">created a vscode workspace file for the repo (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"2344109209\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/29830\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/29830/hovercard\" href=\"https://github.com/react/react/pull/29830\">#29830</a><a data-pjax=\"true\" title=\"created a vscode workspace file for the repo (#29830)\n\n### Summary\r\n\r\nSimilarly to what has been done on the `react-native` repo in\r\nhttps://github.com/facebook/react-native/pull/43851, this PR adds a\r\n`react.code-workspace` workspace file when using VSCode.\r\n\r\nThis disables the built-in TypeScript Language Service for `.js`, `.ts`,\r\nand `.json` files, recommends extensions, enables `formatOnSave`,\r\nexcludes certain files in search, and configures Flow language support.\r\n\r\n### Motivation\r\n\r\nThis is a DevX benefit for **React contributors** using open source VS\r\nCode. Without this, it takes quite a long time to set up the environment\r\nin vscode to work well.\r\n\r\nFor me the following two points took around an hour each to figure out,\r\nbut for others it may take even more (screenshots can be found below):\r\n* Search with &quot;files to include&quot; was searching in ignored files\r\n(compiled/generated)\r\n* Configure language validation and prettier both in &quot;packages&quot; that use\r\nflow and in the &quot;compiler&quot; folder that uses typescript.\r\n\r\n### Recommended extensions\r\n\r\nNOTE: The recommended extensions list is currently minimal — happy to\r\nextend this now or in future, but let's aim to keep these conservative\r\nat the moment.\r\n\r\n* Flow — language support\r\n* EditorConfig — formatting based on `.editorconfig`, all file types\r\n* Prettier — formatting for JS* files\r\n* ESLint — linter for JS* files\r\n\r\n### Why `react.code-workspace`?\r\n\r\n`.code-workspace` files have slight extra behaviours over a `.vscode/`\r\ndirectory:\r\n\r\n* Allows user to opt-in or skip.\r\n* Allows double-click launching from file managers.\r\n* Allows base folder (and any subfolders in future) to be opened with\r\nlocal file tree scope (useful in fbsource!)\r\n* (Minor point) Single config file over multiple files.\r\nhttps://code.visualstudio.com/docs/editor/workspaces\r\n\r\n### Test plan\r\nAgainst a new un-configured copy of Visual Studio Code Insiders.\r\n\r\n**Without workspace config**\r\n\r\n❌ .js files raise errors by default (built-in TypeScript language\r\nservice)\r\n❌ When using the Flow VS Code extension, the wrong version (global) of\r\nFlow is used.\r\n&lt;img width=&quot;978&quot; alt=&quot;Screenshot 2024-06-10 at 16 03 59&quot;\r\nsrc=&quot;https://github.com/facebook/react/assets/5188459/17e19ba4-bac2-48ea-9b35-6b4b6242bcc1&quot;&gt;\r\n\r\n❌ Searching in excluded files when the &quot;include&quot; field is specified\r\n&lt;img width=&quot;502&quot; alt=&quot;Screenshot 2024-06-10 at 15 41 24&quot;\r\nsrc=&quot;https://github.com/facebook/react/assets/5188459/00248755-7905-41bc-b303-498ddba82108&quot;&gt;\r\n\r\n**With workspace config**\r\n\r\n✅ Built-in TypeScript Language Service is disabled for .js files, but\r\nstill enabled for .ts[x] files\r\n![Screen Recording 2024-06-13 at 12 21\r\n24](https://github.com/facebook/react/assets/5188459/6048218c-f316-44cd-8771-d2d0e848991d)\r\n\r\n✅ Flow language support is configured correctly against flow version in\r\npackage.json\r\n&lt;img width=&quot;993&quot; alt=&quot;Screenshot 2024-06-10 at 16 03 44&quot;\r\nsrc=&quot;https://github.com/facebook/react/assets/5188459/b54e143c-a013-4e73-8995-3af7b5a03e36&quot;&gt;\r\n\r\n✅ Does not search in excluded files when the &quot;include&quot; field is\r\nspecified\r\n&lt;img width=&quot;555&quot; alt=&quot;Screenshot 2024-06-10 at 15 39 18&quot;\r\nsrc=&quot;https://github.com/facebook/react/assets/5188459/dd3e5344-84fb-4b5d-8689-4c8bd28168e0&quot;&gt;\r\n\r\n✅ Workspace config is suggested when folder is opened in VS Code\r\n\r\n![image](https://github.com/facebook/react/assets/5188459/7434261f-1057-4954-9885-b057a10684ad)\r\n\r\n✅ Dialog is shown on workspace launch with recommended VS Code\r\nextensions\r\n&lt;img width=&quot;580&quot; alt=&quot;Screenshot 2024-06-10 at 15 40 52&quot;\r\nsrc=&quot;https://github.com/facebook/react/assets/5188459/c6406fb6-92a0-47f1-8497-4ffe899bb6a9&quot;&gt;\" class=\"Link--secondary\" href=\"/react/react/commit/dfd30974aba0d7740e084f70a8af1cd4c54bb273\">)</a>",
+        "sha": "dfd30974aba0d7740e084f70a8af1cd4c54bb273"
+      },
+      "link": "https://github.com/react/react/blob/main/react.code-workspace",
+      "name": "react.code-workspace",
+      "path": "react.code-workspace",
+      "type": "file"
+    },
+    {
+      "latest_commit": {
+        "committed_at": "2026-11-16T18:47:53Z",
+        "committed_utc": 1794854873,
+        "link": "https://github.com/react/react/commit/01c059f4c983000021c8b152ac040ea6b5989834",
+        "message": "Upgrade @playwright/test to 1.65.1 across the repo ( #38263 )",
+        "message_html": "<a data-pjax=\"true\" title=\"Upgrade @playwright/test to 1.65.1 across the repo (#38263)\n\nFixes\n```\nFailed to install browsers\nError: ERROR: Playwright does not support chromium on ubuntu26.04-x64\n```\n--\nhttps://github.com/react/react/actions/runs/43270221034/job/131397237559?pr=38135#step:8:9\n\n\nBumps `@playwright/test` to `^1.65.1` (latest) everywhere it's declared.\n\nIt was already bumped to 1.65.0 in React DevTools inline. Other\nworktrees still used older versions that are not compatible with Ubuntu\n26 so we need to update them as well.\n\nNow the version is consistent across the repo.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\n---------\n\nCo-authored-by: Claude Code (claude-code/moonshotai/kimi-k3[1m]) &lt;noreply@anthropic.com&gt;\" class=\"Link--secondary\" href=\"/react/react/commit/01c059f4c983000021c8b152ac040ea6b5989834\">Upgrade @playwright/test to 1.65.1 across the repo (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6426294224\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/38263\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/38263/hovercard\" href=\"https://github.com/react/react/pull/38263\">#38263</a><a data-pjax=\"true\" title=\"Upgrade @playwright/test to 1.65.1 across the repo (#38263)\n\nFixes\n```\nFailed to install browsers\nError: ERROR: Playwright does not support chromium on ubuntu26.04-x64\n```\n--\nhttps://github.com/react/react/actions/runs/43270221034/job/131397237559?pr=38135#step:8:9\n\n\nBumps `@playwright/test` to `^1.65.1` (latest) everywhere it's declared.\n\nIt was already bumped to 1.65.0 in React DevTools inline. Other\nworktrees still used older versions that are not compatible with Ubuntu\n26 so we need to update them as well.\n\nNow the version is consistent across the repo.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\n---------\n\nCo-authored-by: Claude Code (claude-code/moonshotai/kimi-k3[1m]) &lt;noreply@anthropic.com&gt;\" class=\"Link--secondary\" href=\"/react/react/commit/01c059f4c983000021c8b152ac040ea6b5989834\">)</a>",
+        "sha": "01c059f4c983000021c8b152ac040ea6b5989834"
+      },
+      "link": "https://github.com/react/react/blob/main/yarn.lock",
+      "name": "yarn.lock",
+      "path": "yarn.lock",
+      "type": "file"
+    }
+  ],
+  "funding": null,
+  "languages": [
+    {
+      "color": "#f1e05a",
+      "name": "JavaScript",
+      "percentage": 48.6
+    },
+    {
+      "color": "#dea584",
+      "name": "Rust",
+      "percentage": 26.5
+    },
+    {
+      "color": "#3178c6",
+      "name": "TypeScript",
+      "percentage": 22.8
+    },
+    {
+      "color": "#e34c26",
+      "name": "HTML",
+      "percentage": 1
+    },
+    {
+      "color": "#663399",
+      "name": "CSS",
+      "percentage": 0.8
+    },
+    {
+      "color": "#244776",
+      "name": "CoffeeScript",
+      "percentage": 0.2
+    },
+    {
+      "color": "#89e051",
+      "name": "Shell",
+      "percentage": 0.1
+    }
+  ],
+  "latest_commit": {
+    "authors": [
+      {
+        "avatar_url": "https://avatars.githubusercontent.com/u/3624098?v=4",
+        "is_github": false,
+        "link": "https://github.com/acdlite",
+        "login": "acdlite",
+        "name": "Andrew Clark",
+        "profile_name": "Andrew Clark"
+      }
+    ],
+    "body": "Work outside a task can still add rows to a Flight render: a weak thenable that settles, a hint from `preload()`, a DEV console log, or a Ledger write from an async continuation that outlives the render. Until now these were accepted until the destination was closed, so whether they reached the bytes depended on how fast the destination drained and when it was attached. A render that wasn't piped yet, or a prerender whose prelude hadn't been read, could pick up rows long after its last task had completed. Now they're accepted only while the render has a task pending. Once the last task completes, the render's rows are fixed, and writing them only drains what's already queued. Writes made while a render is aborting are still accepted, since the tasks being aborted are still pending. This is the contract weak thenables were meant to have: a weak thenable doesn't hold the stream open, so it gets in only while something else does. A thenable that notifies its listeners synchronously is still guaranteed delivery of any value it settles with before the last task completes. It also keeps a tee in step with the bytes. A tee closes once every row has been emitted, without waiting for the rows to be written, so a row added after that point reached the bytes but not the tee. SSR then left a weak reference pending forever where the browser resolved it, which could cause a hydration mismatch.",
+    "body_html": "Work outside a task can still add rows to a Flight render: a weak\nthenable that settles, a hint from `preload()`, a DEV console log, or a\nLedger write from an async continuation that outlives the render. Until\nnow these were accepted until the destination was closed, so whether\nthey reached the bytes depended on how fast the destination drained and\nwhen it was attached. A render that wasn't piped yet, or a prerender\nwhose prelude hadn't been read, could pick up rows long after its last\ntask had completed.\n\nNow they're accepted only while the render has a task pending. Once the\nlast task completes, the render's rows are fixed, and writing them only\ndrains what's already queued. Writes made while a render is aborting are\nstill accepted, since the tasks being aborted are still pending.\n\nThis is the contract weak thenables were meant to have: a weak thenable\ndoesn't hold the stream open, so it gets in only while something else\ndoes. A thenable that notifies its listeners synchronously is still\nguaranteed delivery of any value it settles with before the last task\ncompletes.\n\nIt also keeps a tee in step with the bytes. A tee closes once every row\nhas been emitted, without waiting for the rows to be written, so a row\nadded after that point reached the bytes but not the tee. SSR then left\na weak reference pending forever where the browser resolved it, which\ncould cause a hydration mismatch.",
+    "checks": {
+      "state": "success"
+    },
+    "committed_at": "2026-12-01T15:01:41Z",
+    "committed_utc": 1796137301,
+    "committer": {
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "is_github": true,
+      "link": "https://github.com/web-flow",
+      "login": "web-flow",
+      "name": "GitHub",
+      "profile_name": "GitHub Web Flow"
+    },
+    "is_spoofed": false,
+    "link": "https://github.com/react/react/commit/f732f2ad70f3334c7631b4cf7da413b0471521ea",
+    "message": "[Flight] Stop adding rows once a render's last task completes ( #38401 )",
+    "message_html": "<a data-pjax=\"true\" data-hovercard-url=\"/react/react/commit/f732f2ad70f3334c7631b4cf7da413b0471521ea/hovercard\" data-hovercard-type=\"commit\" class=\"Link--secondary\" href=\"/react/react/commit/f732f2ad70f3334c7631b4cf7da413b0471521ea\">[Flight] Stop adding rows once a render's last task completes (</a><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6631679693\" data-permission-text=\"Title is private\" data-url=\"https://github.com/react/react/issues/38401\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/react/react/pull/38401/hovercard\" href=\"https://github.com/react/react/pull/38401\">#38401</a><a data-pjax=\"true\" data-hovercard-url=\"/react/react/commit/f732f2ad70f3334c7631b4cf7da413b0471521ea/hovercard\" data-hovercard-type=\"commit\" class=\"Link--secondary\" href=\"/react/react/commit/f732f2ad70f3334c7631b4cf7da413b0471521ea\">)</a>",
+    "pushed_at": null,
+    "pushed_utc": null,
+    "pusher": null,
+    "sha": "f732f2ad70f3334c7631b4cf7da413b0471521ea"
+  },
+  "latest_release": {
+    "link": "https://github.com/react/react/releases/tag/v19.3.1",
+    "name": "19.3.1 (October 14th, 2026)",
+    "published_at": "2026-10-14T17:06:15Z",
+    "published_utc": 1791997575,
+    "tag": "v19.3.1"
+  },
+  "metadata_available": true,
+  "readme": {
+    "html": "<article class=\"markdown-body entry-content container-lg\" itemprop=\"text\"><div class=\"markdown-heading\" dir=\"auto\"><h1 tabindex=\"-1\" class=\"heading-element\" dir=\"auto\"><a href=\"https://react.dev/\" rel=\"nofollow\">React</a> · <a href=\"https://github.com/react/react/blob/main/LICENSE\"><img src=\"https://camo.githubusercontent.com/3f66e5c1e948d61ed1824c4de00ca0cfdf12d13a6e274045433807519130c96e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6c6963656e73652d4d49542d626c75652e737667\" alt=\"GitHub license\" data-canonical-src=\"https://img.shields.io/badge/license-MIT-blue.svg\" style=\"max-width: 100%;\"></a> <a href=\"https://www.npmjs.com/package/react\" rel=\"nofollow\"><img src=\"https://camo.githubusercontent.com/98f4a26b60cf1aae2260a660532fe61dae1e2bad0adb2b600312f8b8ef7c7c1d/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f762f72656163742e7376673f7374796c653d666c6174\" alt=\"npm version\" data-canonical-src=\"https://img.shields.io/npm/v/react.svg?style=flat\" style=\"max-width: 100%;\"></a> <a href=\"https://github.com/react/react/actions/workflows/runtime_build_and_test.yml\"><img src=\"https://github.com/react/react/actions/workflows/runtime_build_and_test.yml/badge.svg\" alt=\"(Runtime) Build and Test\" style=\"max-width: 100%;\"></a> <a href=\"https://github.com/react/react/actions/workflows/compiler_typescript.yml\"><img src=\"https://github.com/react/react/actions/workflows/compiler_typescript.yml/badge.svg?branch=main\" alt=\"(Compiler) TypeScript\" style=\"max-width: 100%;\"></a> <a href=\"https://legacy.reactjs.org/docs/how-to-contribute.html#your-first-pull-request\" rel=\"nofollow\"><img src=\"https://camo.githubusercontent.com/f810eca163a5b049b298193bb8f4bb857aa3c932a6bbf9d201b883b35d76443f/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5052732d77656c636f6d652d627269676874677265656e2e737667\" alt=\"PRs Welcome\" data-canonical-src=\"https://img.shields.io/badge/PRs-welcome-brightgreen.svg\" style=\"max-width: 100%;\"></a></h1><a id=\"user-content-react------\" class=\"anchor\" aria-label=\"Permalink: React · \" href=\"#react------\"><svg data-component=\"Octicon\" class=\"octicon octicon-link\" viewBox=\"0 0 16 16\" version=\"1.1\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z\"></path></svg></a></div>\n<p dir=\"auto\">React is a JavaScript library for building user interfaces.</p>\n<ul dir=\"auto\">\n<li><strong>Declarative:</strong> React makes it painless to create interactive UIs. Design simple views for each state in your application, and React will efficiently update and render just the right components when your data changes. Declarative views make your code more predictable, simpler to understand, and easier to debug.</li>\n<li><strong>Component-Based:</strong> Build encapsulated components that manage their own state, then compose them to make complex UIs. Since component logic is written in JavaScript instead of templates, you can easily pass rich data through your app and keep the state out of the DOM.</li>\n<li><strong>Learn Once, Write Anywhere:</strong> We don't make assumptions about the rest of your technology stack, so you can develop new features in React without rewriting existing code. React can also render on the server using <a href=\"https://nodejs.org/en\" rel=\"nofollow\">Node</a> and power mobile apps using <a href=\"https://reactnative.dev/\" rel=\"nofollow\">React Native</a>.</li>\n</ul>\n<p dir=\"auto\"><a href=\"https://react.dev/learn\" rel=\"nofollow\">Learn how to use React in your project</a>.</p>\n<div class=\"markdown-heading\" dir=\"auto\"><h2 tabindex=\"-1\" class=\"heading-element\" dir=\"auto\">Installation</h2><a id=\"user-content-installation\" class=\"anchor\" aria-label=\"Permalink: Installation\" href=\"#installation\"><svg data-component=\"Octicon\" class=\"octicon octicon-link\" viewBox=\"0 0 16 16\" version=\"1.1\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z\"></path></svg></a></div>\n<p dir=\"auto\">React has been designed for gradual adoption from the start, and <strong>you can use as little or as much React as you need</strong>:</p>\n<ul dir=\"auto\">\n<li>Use <a href=\"https://react.dev/learn\" rel=\"nofollow\">Quick Start</a> to get a taste of React.</li>\n<li><a href=\"https://react.dev/learn/add-react-to-an-existing-project\" rel=\"nofollow\">Add React to an Existing Project</a> to use as little or as much React as you need.</li>\n<li><a href=\"https://react.dev/learn/start-a-new-react-project\" rel=\"nofollow\">Create a New React App</a> if you're looking for a powerful JavaScript toolchain.</li>\n</ul>\n<div class=\"markdown-heading\" dir=\"auto\"><h2 tabindex=\"-1\" class=\"heading-element\" dir=\"auto\">Documentation</h2><a id=\"user-content-documentation\" class=\"anchor\" aria-label=\"Permalink: Documentation\" href=\"#documentation\"><svg data-component=\"Octicon\" class=\"octicon octicon-link\" viewBox=\"0 0 16 16\" version=\"1.1\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z\"></path></svg></a></div>\n<p dir=\"auto\">You can find the React documentation <a href=\"https://react.dev/\" rel=\"nofollow\">on the website</a>.</p>\n<p dir=\"auto\">Check out the <a href=\"https://react.dev/learn\" rel=\"nofollow\">Getting Started</a> page for a quick overview.</p>\n<p dir=\"auto\">The documentation is divided into several sections:</p>\n<ul dir=\"auto\">\n<li><a href=\"https://react.dev/learn\" rel=\"nofollow\">Quick Start</a></li>\n<li><a href=\"https://react.dev/learn/tutorial-tic-tac-toe\" rel=\"nofollow\">Tutorial</a></li>\n<li><a href=\"https://react.dev/learn/thinking-in-react\" rel=\"nofollow\">Thinking in React</a></li>\n<li><a href=\"https://react.dev/learn/installation\" rel=\"nofollow\">Installation</a></li>\n<li><a href=\"https://react.dev/learn/describing-the-ui\" rel=\"nofollow\">Describing the UI</a></li>\n<li><a href=\"https://react.dev/learn/adding-interactivity\" rel=\"nofollow\">Adding Interactivity</a></li>\n<li><a href=\"https://react.dev/learn/managing-state\" rel=\"nofollow\">Managing State</a></li>\n<li><a href=\"https://react.dev/learn/escape-hatches\" rel=\"nofollow\">Advanced Guides</a></li>\n<li><a href=\"https://react.dev/reference/react\" rel=\"nofollow\">API Reference</a></li>\n<li><a href=\"https://react.dev/community\" rel=\"nofollow\">Where to Get Support</a></li>\n<li><a href=\"https://legacy.reactjs.org/docs/how-to-contribute.html\" rel=\"nofollow\">Contributing Guide</a></li>\n</ul>\n<p dir=\"auto\">You can improve it by sending pull requests to <a href=\"https://github.com/reactjs/react.dev\">this repository</a>.</p>\n<div class=\"markdown-heading\" dir=\"auto\"><h2 tabindex=\"-1\" class=\"heading-element\" dir=\"auto\">Examples</h2><a id=\"user-content-examples\" class=\"anchor\" aria-label=\"Permalink: Examples\" href=\"#examples\"><svg data-component=\"Octicon\" class=\"octicon octicon-link\" viewBox=\"0 0 16 16\" version=\"1.1\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z\"></path></svg></a></div>\n<p dir=\"auto\">We have several examples <a href=\"https://react.dev/\" rel=\"nofollow\">on the website</a>. Here is the first one to get you started:</p>\n<div class=\"snippet-clipboard-content notranslate position-relative overflow-auto\" data-snippet-clipboard-copy-content=\"import { createRoot } from 'react-dom/client';\n\nfunction HelloMessage({ name }) {\n  return &lt;div&gt;Hello {name}&lt;/div&gt;;\n}\n\nconst root = createRoot(document.getElementById('container'));\nroot.render(&lt;HelloMessage name=&quot;Taylor&quot; /&gt;);\"><pre lang=\"jsx\" class=\"notranslate\"><code>import { createRoot } from 'react-dom/client';\n\nfunction HelloMessage({ name }) {\n  return &lt;div&gt;Hello {name}&lt;/div&gt;;\n}\n\nconst root = createRoot(document.getElementById('container'));\nroot.render(&lt;HelloMessage name=\"Taylor\" /&gt;);\n</code></pre></div>\n<p dir=\"auto\">This example will render \"Hello Taylor\" into a container on the page.</p>\n<p dir=\"auto\">You'll notice that we used an HTML-like syntax; <a href=\"https://react.dev/learn#writing-markup-with-jsx\" rel=\"nofollow\">we call it JSX</a>. JSX is not required to use React, but it makes code more readable, and writing it feels like writing HTML.</p>\n<div class=\"markdown-heading\" dir=\"auto\"><h2 tabindex=\"-1\" class=\"heading-element\" dir=\"auto\">Contributing</h2><a id=\"user-content-contributing\" class=\"anchor\" aria-label=\"Permalink: Contributing\" href=\"#contributing\"><svg data-component=\"Octicon\" class=\"octicon octicon-link\" viewBox=\"0 0 16 16\" version=\"1.1\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z\"></path></svg></a></div>\n<p dir=\"auto\">The main purpose of this repository is to continue evolving React core, making it faster and easier to use. Development of React happens in the open on GitHub, and we are grateful to the community for contributing bugfixes and improvements. Read below to learn how you can take part in improving React.</p>\n<div class=\"markdown-heading\" dir=\"auto\"><h3 tabindex=\"-1\" class=\"heading-element\" dir=\"auto\"><a href=\"https://code.fb.com/codeofconduct\" rel=\"nofollow\">Code of Conduct</a></h3><a id=\"user-content-code-of-conduct\" class=\"anchor\" aria-label=\"Permalink: Code of Conduct\" href=\"#code-of-conduct\"><svg data-component=\"Octicon\" class=\"octicon octicon-link\" viewBox=\"0 0 16 16\" version=\"1.1\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z\"></path></svg></a></div>\n<p dir=\"auto\">Facebook has adopted a Code of Conduct that we expect project participants to adhere to. Please read <a href=\"https://code.fb.com/codeofconduct\" rel=\"nofollow\">the full text</a> so that you can understand what actions will and will not be tolerated.</p>\n<div class=\"markdown-heading\" dir=\"auto\"><h3 tabindex=\"-1\" class=\"heading-element\" dir=\"auto\"><a href=\"https://legacy.reactjs.org/docs/how-to-contribute.html\" rel=\"nofollow\">Contributing Guide</a></h3><a id=\"user-content-contributing-guide\" class=\"anchor\" aria-label=\"Permalink: Contributing Guide\" href=\"#contributing-guide\"><svg data-component=\"Octicon\" class=\"octicon octicon-link\" viewBox=\"0 0 16 16\" version=\"1.1\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z\"></path></svg></a></div>\n<p dir=\"auto\">Read our <a href=\"https://legacy.reactjs.org/docs/how-to-contribute.html\" rel=\"nofollow\">contributing guide</a> to learn about our development process, how to propose bugfixes and improvements, and how to build and test your changes to React.</p>\n<div class=\"markdown-heading\" dir=\"auto\"><h3 tabindex=\"-1\" class=\"heading-element\" dir=\"auto\"><a href=\"https://github.com/react/react/labels/good%20first%20issue\">Good First Issues</a></h3><a id=\"user-content-good-first-issues\" class=\"anchor\" aria-label=\"Permalink: Good First Issues\" href=\"#good-first-issues\"><svg data-component=\"Octicon\" class=\"octicon octicon-link\" viewBox=\"0 0 16 16\" version=\"1.1\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z\"></path></svg></a></div>\n<p dir=\"auto\">To help you get your feet wet and get you familiar with our contribution process, we have a list of <a href=\"https://github.com/react/react/labels/good%20first%20issue\">good first issues</a> that contain bugs that have a relatively limited scope. This is a great place to get started.</p>\n<div class=\"markdown-heading\" dir=\"auto\"><h3 tabindex=\"-1\" class=\"heading-element\" dir=\"auto\">License</h3><a id=\"user-content-license\" class=\"anchor\" aria-label=\"Permalink: License\" href=\"#license\"><svg data-component=\"Octicon\" class=\"octicon octicon-link\" viewBox=\"0 0 16 16\" version=\"1.1\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z\"></path></svg></a></div>\n<p dir=\"auto\">React is <a href=\"/react/react/blob/main/LICENSE\">MIT licensed</a>.</p>\n</article>",
+    "link": "https://github.com/react/react/blob/main/README.md",
+    "name": "README.md",
+    "path": "README.md",
+    "ref": "main",
+    "text": "React · React is a JavaScript library for building user interfaces. Declarative: React makes it painless to create interactive UIs. Design simple views for each state in your application, and React will efficiently update and render just the right components when your data changes. Declarative views make your code more predictable, simpler to understand, and easier to debug. Component-Based: Build encapsulated components that manage their own state, then compose them to make complex UIs. Since component logic is written in JavaScript instead of templates, you can easily pass rich data through your app and keep the state out of the DOM. Learn Once, Write Anywhere: We don't make assumptions about the rest of your technology stack, so you can develop new features in React without rewriting existing code. React can also render on the server using Node and power mobile apps using React Native . Learn how to use React in your project . Installation React has been designed for gradual adoption from the start, and you can use as little or as much React as you need : Use Quick Start to get a taste of React. Add React to an Existing Project to use as little or as much React as you need. Create a New React App if you're looking for a powerful JavaScript toolchain. Documentation You can find the React documentation on the website . Check out the Getting Started page for a quick overview. The documentation is divided into several sections: Quick Start Tutorial Thinking in React Installation Describing the UI Adding Interactivity Managing State Advanced Guides API Reference Where to Get Support Contributing Guide You can improve it by sending pull requests to this repository . Examples We have several examples on the website . Here is the first one to get you started: import { createRoot } from 'react-dom/client'; function HelloMessage({ name }) { return <div>Hello {name}</div>; } const root = createRoot(document.getElementById('container')); root.render(<HelloMessage name=\"Taylor\" />); This example will render \"Hello Taylor\" into a container on the page. You'll notice that we used an HTML-like syntax; we call it JSX . JSX is not required to use React, but it makes code more readable, and writing it feels like writing HTML. Contributing The main purpose of this repository is to continue evolving React core, making it faster and easier to use. Development of React happens in the open on GitHub, and we are grateful to the community for contributing bugfixes and improvements. Read below to learn how you can take part in improving React. Code of Conduct Facebook has adopted a Code of Conduct that we expect project participants to adhere to. Please read the full text so that you can understand what actions will and will not be tolerated. Contributing Guide Read our contributing guide to learn about our development process, how to propose bugfixes and improvements, and how to build and test your changes to React. Good First Issues To help you get your feet wet and get you familiar with our contribution process, we have a list of good first issues that contain bugs that have a relatively limited scope. This is a great place to get started. License React is MIT licensed .",
+    "toc": [
+      {
+        "anchor": "react------",
+        "level": 1,
+        "text": "React · "
+      },
+      {
+        "anchor": "installation",
+        "level": 2,
+        "text": "Installation"
+      },
+      {
+        "anchor": "documentation",
+        "level": 2,
+        "text": "Documentation"
+      },
+      {
+        "anchor": "examples",
+        "level": 2,
+        "text": "Examples"
+      },
+      {
+        "anchor": "contributing",
+        "level": 2,
+        "text": "Contributing"
+      },
+      {
+        "anchor": "code-of-conduct",
+        "level": 3,
+        "text": "Code of Conduct"
+      },
+      {
+        "anchor": "contributing-guide",
+        "level": 3,
+        "text": "Contributing Guide"
+      },
+      {
+        "anchor": "good-first-issues",
+        "level": 3,
+        "text": "Good First Issues"
+      },
+      {
+        "anchor": "license",
+        "level": 3,
+        "text": "License"
+      }
+    ]
+  },
+  "repository": {
+    "allow_forking": true,
+    "archive_url": "https://github.com/react/react/archive/refs/heads/main.zip",
+    "branches_count": 1085,
+    "branches_count_approximate": false,
+    "clone_url": "https://github.com/react/react.git",
+    "commits_count": 21823,
+    "commits_count_approximate": false,
+    "commits_display": "21,823",
+    "contributors_count": 1790,
+    "contributors_count_approximate": false,
+    "created_at": "2013-05-24T16:15:54Z",
+    "created_utc": 1369412154,
+    "current_commit": "f732f2ad70f3334c7631b4cf7da413b0471521ea",
+    "default_branch": "main",
+    "description": "The library for web and native user interfaces.",
+    "files_count": 35,
+    "files_truncated": false,
+    "forks": 51900,
+    "full_name": "react/react",
+    "git_url": "git://github.com/react/react.git",
+    "has_citation": false,
+    "has_code_of_conduct": true,
+    "has_contributing_guide": true,
+    "has_discussions": false,
+    "has_issues": true,
+    "has_pages": true,
+    "has_projects": false,
+    "has_pull_requests": true,
+    "has_security_policy": true,
+    "has_wiki": false,
+    "id": 10270250,
+    "is_archived": false,
+    "is_disabled": false,
+    "is_empty": false,
+    "is_fork": false,
+    "is_mirror": false,
+    "is_open_issues_count_capped": false,
+    "is_open_pull_requests_count_capped": false,
+    "is_template": false,
+    "language": "JavaScript",
+    "language_color": "#f1e05a",
+    "license": {
+      "key": "mit",
+      "link": "https://github.com/react/react/blob/main/LICENSE",
+      "name": "MIT License",
+      "spdx_id": "MIT"
+    },
+    "link": "https://github.com/react/react",
+    "mirror_url": null,
+    "name": "react",
+    "network_count": 51900,
+    "node_id": "MDEwOlJlcG9zaXRvcnkxMDI3MDI1MA==",
+    "open_issues_and_pull_requests_count": 1670,
+    "open_issues_count": 906,
+    "open_issues_count_approximate": false,
+    "open_issues_display": "906",
+    "open_pull_requests_count": 764,
+    "open_pull_requests_count_approximate": false,
+    "open_pull_requests_display": "764",
+    "owner": {
+      "avatar_url": "https://avatars.githubusercontent.com/u/102812?v=4",
+      "id": 102812,
+      "link": "https://github.com/react",
+      "login": "react",
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjEwMjgxMg==",
+      "type": "Organization"
+    },
+    "pull_request_creation_policy": "all",
+    "pushed_at": "2026-12-01T19:20:21Z",
+    "pushed_utc": 1796152821,
+    "releases_count": 137,
+    "size_kb": 1159533,
+    "social_image": "https://opengraph.githubassets.com/fcff4304353b349a57a774c30a153f7c362cb5d422d6f7fcd2ff777b108d7a62/react/react",
+    "ssh_url": "org-102812@github.com:react/react.git",
+    "stars": 253019,
+    "svn_url": "https://github.com/react/react",
+    "tags_count": 180,
+    "topics": [
+      "declarative",
+      "frontend",
+      "javascript",
+      "library",
+      "react",
+      "ui"
+    ],
+    "updated_at": "2026-12-01T20:24:22Z",
+    "updated_utc": 1796156662,
+    "used_by_count": 30206547,
+    "used_by_count_approximate": false,
+    "visibility": "public",
+    "watchers": 6612,
+    "web_commit_signoff_required": false,
+    "website": "https://react.dev"
+  }
+}
