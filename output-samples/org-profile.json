@@ -223,7 +223,7 @@
     "created_utc": 1386702408,
     "description": "Open source projects and samples from Microsoft",
     "email": "opensource@microsoft.com",
-    "followers": 135063,
+    "followers": 135071,
     "followers_display_count": 135000,
     "has_organization_projects": true,
     "has_repository_projects": true,
@@ -253,136 +253,6 @@
   },
   "repositories": [
     {
-      "description": "CLI for testing and evaluating AI agent workflows, custom agents, and skills with repeatable scenarios, graders, evidence, and CI integration.",
-      "forks": 108,
-      "full_name": "microsoft/waza",
-      "issues": 66,
-      "language": "Go",
-      "language_color": "#00ADD8",
-      "link": "https://github.com/microsoft/waza",
-      "name": "waza",
-      "owner": {
-        "login": "microsoft"
-      },
-      "position": 1,
-      "pull_requests": 15,
-      "stars": 1528,
-      "updated_at": "2026-12-01T20:59:16Z",
-      "updated_utc": 1796158756,
-      "visibility": "Public"
-    },
-    {
-      "description": "The Microsoft community Windows Package Manager manifest repository",
-      "forks": 13702,
-      "full_name": "microsoft/winget-pkgs",
-      "issues": 1400,
-      "link": "https://github.com/microsoft/winget-pkgs",
-      "name": "winget-pkgs",
-      "owner": {
-        "login": "microsoft"
-      },
-      "position": 2,
-      "pull_requests": 5000,
-      "stars": 11402,
-      "updated_at": "2026-12-01T20:59:14Z",
-      "updated_utc": 1796158754,
-      "visibility": "Public"
-    },
-    {
-      "description": "The Microsoft Xbox Live Developer Tools enables game developers to create their own tools for the Xbox Live service and access ones created by Microsoft.",
-      "forks": 65,
-      "full_name": "microsoft/xbox-live-developer-tools",
-      "issues": 3,
-      "language": "C#",
-      "language_color": "#7355dd",
-      "link": "https://github.com/microsoft/xbox-live-developer-tools",
-      "name": "xbox-live-developer-tools",
-      "owner": {
-        "login": "microsoft"
-      },
-      "position": 3,
-      "pull_requests": 0,
-      "stars": 153,
-      "updated_at": "2026-12-01T20:58:58Z",
-      "updated_utc": 1796158738,
-      "visibility": "Public"
-    },
-    {
-      "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
-      "forks": 17,
-      "full_name": "microsoft/agent-framework",
-      "issues": 682,
-      "language": "Python",
-      "language_color": "#3572A5",
-      "link": "https://github.com/microsoft/agent-framework",
-      "name": "agent-framework",
-      "owner": {
-        "login": "microsoft"
-      },
-      "position": 4,
-      "pull_requests": 223,
-      "stars": 83,
-      "updated_at": "2026-12-01T20:58:56Z",
-      "updated_utc": 1796158736,
-      "visibility": "Public"
-    },
-    {
-      "description": "A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your project off right, or upgrade your existing projects to get the most out of GitHub Copilot",
-      "forks": 363,
-      "full_name": "microsoft/hve-core",
-      "issues": 251,
-      "language": "PowerShell",
-      "language_color": "#012456",
-      "link": "https://github.com/microsoft/hve-core",
-      "name": "hve-core",
-      "owner": {
-        "login": "microsoft"
-      },
-      "position": 5,
-      "pull_requests": 42,
-      "stars": 1654,
-      "updated_at": "2026-12-01T20:58:41Z",
-      "updated_utc": 1796158721,
-      "visibility": "Public"
-    },
-    {
-      "forks": 31,
-      "full_name": "microsoft/azure-linux-dev-tools",
-      "issues": 33,
-      "language": "Go",
-      "language_color": "#00ADD8",
-      "link": "https://github.com/microsoft/azure-linux-dev-tools",
-      "name": "azure-linux-dev-tools",
-      "owner": {
-        "login": "microsoft"
-      },
-      "position": 6,
-      "pull_requests": 23,
-      "stars": 21,
-      "updated_at": "2026-12-01T20:58:39Z",
-      "updated_utc": 1796158719,
-      "visibility": "Public"
-    },
-    {
-      "description": "Infrastructure for testing computer systems.",
-      "forks": 30,
-      "full_name": "microsoft/HOBL",
-      "issues": 3,
-      "language": "Python",
-      "language_color": "#3572A5",
-      "link": "https://github.com/microsoft/HOBL",
-      "name": "HOBL",
-      "owner": {
-        "login": "microsoft"
-      },
-      "position": 7,
-      "pull_requests": 20,
-      "stars": 17,
-      "updated_at": "2026-12-01T20:58:38Z",
-      "updated_utc": 1796158718,
-      "visibility": "Public"
-    },
-    {
       "description": "Declarative orchestration for AI agents, workflows, and governance — Kubernetes for cognition.",
       "forks": 3,
       "full_name": "microsoft/kognition",
@@ -394,49 +264,182 @@
       "owner": {
         "login": "microsoft"
       },
-      "position": 8,
-      "pull_requests": 4,
+      "position": 1,
+      "pull_requests": 1,
       "stars": 3,
-      "updated_at": "2026-12-01T20:58:25Z",
-      "updated_utc": 1796158705,
+      "updated_at": "2026-12-02T00:08:11Z",
+      "updated_utc": 1796170091,
       "visibility": "Public"
     },
     {
-      "description": "A security-focused library OS supporting kernel- and user-mode execution",
-      "forks": 189,
-      "full_name": "microsoft/litebox",
-      "issues": 120,
+      "description": "Cross-Platform Micro-VM Sandbox for Agentic Workloads",
+      "forks": 70,
+      "full_name": "microsoft/nvx",
+      "issues": 50,
       "language": "Rust",
       "language_color": "#dea584",
-      "link": "https://github.com/microsoft/litebox",
-      "name": "litebox",
+      "link": "https://github.com/microsoft/nvx",
+      "name": "nvx",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 2,
+      "pull_requests": 16,
+      "stars": 882,
+      "updated_at": "2026-12-02T00:07:14Z",
+      "updated_utc": 1796170034,
+      "visibility": "Public"
+    },
+    {
+      "description": "Official Aspire skills and plugins for AI coding agents to initialize, wire, orchestrate, monitor, and deploy distributed apps.",
+      "forks": 12,
+      "full_name": "microsoft/aspire-skills",
+      "issues": 22,
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "link": "https://github.com/microsoft/aspire-skills",
+      "name": "aspire-skills",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 3,
+      "pull_requests": 17,
+      "stars": 103,
+      "updated_at": "2026-12-02T00:07:05Z",
+      "updated_utc": 1796170025,
+      "visibility": "Public"
+    },
+    {
+      "description": "Unified shell for the Amplifier project",
+      "forks": 8,
+      "full_name": "microsoft/amplifier-unified",
+      "issues": 107,
+      "language": "Python",
+      "language_color": "#3572A5",
+      "link": "https://github.com/microsoft/amplifier-unified",
+      "name": "amplifier-unified",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 4,
+      "pull_requests": 13,
+      "stars": 6,
+      "updated_at": "2026-12-02T00:04:58Z",
+      "updated_utc": 1796169898,
+      "visibility": "Public"
+    },
+    {
+      "description": "Live orchestrator module for the Amplifier project",
+      "forks": 0,
+      "full_name": "microsoft/amplifier-module-loop-live",
+      "issues": 2,
+      "language": "Python",
+      "language_color": "#3572A5",
+      "link": "https://github.com/microsoft/amplifier-module-loop-live",
+      "name": "amplifier-module-loop-live",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 5,
+      "pull_requests": 10,
+      "stars": 0,
+      "updated_at": "2026-12-02T00:04:49Z",
+      "updated_utc": 1796169889,
+      "visibility": "Public"
+    },
+    {
+      "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI.",
+      "forks": 1168,
+      "full_name": "microsoft/PyRIT",
+      "issues": 110,
+      "language": "Python",
+      "language_color": "#3572A5",
+      "link": "https://github.com/microsoft/PyRIT",
+      "name": "PyRIT",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 6,
+      "pull_requests": 145,
+      "stars": 5235,
+      "updated_at": "2026-12-02T00:04:43Z",
+      "updated_utc": 1796169883,
+      "visibility": "Public"
+    },
+    {
+      "description": "Aspire is the tool for code-first, extensible, observable dev and deploy.",
+      "forks": 1053,
+      "full_name": "microsoft/aspire",
+      "issues": 2275,
+      "language": "C#",
+      "language_color": "#7355dd",
+      "link": "https://github.com/microsoft/aspire",
+      "name": "aspire",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 7,
+      "pull_requests": 360,
+      "stars": 6464,
+      "updated_at": "2026-12-02T00:04:01Z",
+      "updated_utc": 1796169841,
+      "visibility": "Public"
+    },
+    {
+      "description": "Skills for modern agents in Copilot Studio",
+      "forks": 127,
+      "full_name": "microsoft/cat-agent-skills",
+      "issues": 2,
+      "language": "Python",
+      "language_color": "#3572A5",
+      "link": "https://github.com/microsoft/cat-agent-skills",
+      "name": "cat-agent-skills",
+      "owner": {
+        "login": "microsoft"
+      },
+      "position": 8,
+      "pull_requests": 43,
+      "stars": 124,
+      "updated_at": "2026-12-02T00:03:48Z",
+      "updated_utc": 1796169828,
+      "visibility": "Public"
+    },
+    {
+      "description": "Techniques and datasets for Neuro-formal Verification and Neuro-formal Code Review",
+      "forks": 5,
+      "full_name": "microsoft/neuro-formal-verification",
+      "issues": 15,
+      "language": "Python",
+      "language_color": "#3572A5",
+      "link": "https://github.com/microsoft/neuro-formal-verification",
+      "name": "neuro-formal-verification",
       "owner": {
         "login": "microsoft"
       },
       "position": 9,
-      "pull_requests": 32,
-      "stars": 3310,
-      "updated_at": "2026-12-01T20:57:56Z",
-      "updated_utc": 1796158676,
+      "pull_requests": 5,
+      "stars": 14,
+      "updated_at": "2026-12-02T00:03:43Z",
+      "updated_utc": 1796169823,
       "visibility": "Public"
     },
     {
-      "description": "roosterjs is a framework-independent javascript rich text editor.",
-      "forks": 192,
-      "full_name": "microsoft/roosterjs",
-      "issues": 33,
-      "language": "TypeScript",
-      "language_color": "#3178c6",
-      "link": "https://github.com/microsoft/roosterjs",
-      "name": "roosterjs",
+      "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
+      "forks": 515,
+      "full_name": "microsoft/agent-framework",
+      "issues": 680,
+      "language": "Python",
+      "language_color": "#3572A5",
+      "link": "https://github.com/microsoft/agent-framework",
+      "name": "agent-framework",
       "owner": {
         "login": "microsoft"
       },
       "position": 10,
-      "pull_requests": 8,
-      "stars": 1310,
-      "updated_at": "2026-12-01T20:57:42Z",
-      "updated_utc": 1796158662,
+      "pull_requests": 227,
+      "stars": 87,
+      "updated_at": "2026-12-02T00:03:35Z",
+      "updated_utc": 1796169815,
       "visibility": "Public"
     }
   ],

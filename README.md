@@ -211,7 +211,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/profile-repositories.mjs) · [cURL](examples/curl/profile-repositories.sh) · [Output sample](output-samples/profile-repositories.json) (40 KB)
+[Node.js](examples/nodejs/profile-repositories.mjs) · [cURL](examples/curl/profile-repositories.sh) · [Output sample](output-samples/profile-repositories.json) (36 KB)
 
 ### List a user's starred repositories
 
@@ -282,7 +282,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/repository.mjs) · [cURL](examples/curl/repository.sh) · [Output sample](output-samples/repository.json) (152 KB)
+[Node.js](examples/nodejs/repository.mjs) · [cURL](examples/curl/repository.sh) · [Output sample](output-samples/repository.json) (157 KB)
 
 ## Example output
 
@@ -297,7 +297,7 @@ A real response from `GET /v1/github/profiles/{username}`, trimmed to the first 
     "created_at": "2011-09-03T15:26:22Z",
     "created_utc": 1315063582,
     "email": null,
-    "followers": 334000,
+    "followers": 334017,
     "followers_display_count": 334000,
     "following": 0,
     "following_display_count": 0,
